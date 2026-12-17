@@ -3,6 +3,7 @@ id:'mesopotamia', n:4, title:'Mesopotamia', short:'Mesopotamia', ar:'بلاد ا
 blurb:'The world’s earliest civilization: clay, cuneiform, the first cities, a thousand gods, the Tower of Babel and Gilgamesh.',
 hook:`A land with almost no stone, no wood and no metal, where floods were violent and unpredictable. And yet here, between two rivers, people built the first cities, invented writing and wrote the first great epic. How? Clay, canals and a lot of organisation.`,
 exam:['Greece essay: your best evidence','Agriculture essay'],
+src:[['Mesopotamia: the World\u2019s Earliest Civilization, first chapter (23 pages)','pdf'],['Mesopotamia rewritten notes','pdf'],['Gods, cities as divine homes, the Tower of Babel, Gilgamesh (5 photos)','slides'],['A short version of the Epic of Gilgamesh','drive']],
 sections:[
 {title:'The land between the rivers', ar:'أرض ما بين النهرين', blocks:[
 {t:'def', term:'Mesopotamia', ar:'بلاد ما بين النهرين', h:`From a Greek word meaning "between rivers": the land between the Tigris and the Euphrates. Broadly, eastern Syria, south-eastern Turkey and most of Iraq. The region where the world's earliest civilization developed.`},
@@ -10,6 +11,8 @@ sections:[
 ['Two rivers','The Tigris (about 1,900 km) and Euphrates (about 2,800 km) rise within 80 km of each other in eastern Turkey and flow south-east to the Persian Gulf, where they join as the Shatt al-Arab. The Arabs called them the rāfidān (twin rivers).','دجلة والفرات'],
 ['North vs south','North of Baghdad is Al-Jazīrah ("the Island"); south of it lies Babylonia, named after Babylon. The south is flat alluvial land with marshes (hawrs) that sheltered refugees.','الشمال والجنوب'],
 ['Dangerous floods','The plain is so flat that silt raises the riverbeds; rivers overflow and even change course unless held by dikes. Floods were violent and unpredictable, unlike the calm Nile.','الفيضانات']]},
+{t:'table', head:['Language','Euphrates','Tigris'], rows:[['Sumerian','Buranun','Idigna'],['Akkadian','Purattu','Idiklat'],['Bible (Hebrew)','Perath','Hiddekel'],['Arabic','Al-Furāt (الفرات)','Dijlah (دجلة)'],['Turkish','Fırat','Dicle']]},
+{t:'p', h:`Your reading adds: the Euphrates was always the <b>main source of irrigation</b>, because it flows higher than the plain, while the Tigris cuts deep into it. Near Baghdad the rivers are only about 48 km apart, and in the 3rd century CE five canals joined them there.`},
 {t:'h3', h:'Why irrigation was everything'},
 {t:'p', h:`Rainfall in the southern plain is too low: the ground is hard and dry at least 8 months a year. Farming began in the higher-rainfall hills around Mesopotamia in the 10th millennium BCE, but in the heart of Mesopotamia it only became possible after <b>artificial irrigation</b> was invented, bringing water through a branching network of canals. With irrigation and drainage, the extremely fertile south became a land of plenty and overtook the north around 4000 BCE.`},
 {t:'p', h:`The first irrigation was probably not canals: floodwater was dammed into basins next to the fields. Canals came later, when land near the river could no longer feed everyone.`},
@@ -64,7 +67,7 @@ sections:[
 ['Literature','One of its finest achievements: myths, epics, hymns, lamentations, wisdom literature, the Epic of Gilgamesh.','الأدب'],
 ['Art','Peaks: the art of Uruk IV, Akkadian seal engraving, Ashurbanipal’s reliefs. (The book admits nothing matches the sophistication of Egyptian art.)','الفن'],
 ['Science, of a kind','Endless, careful lists and classifications aiming to include everything, but no general scientific laws, unlike Greek science.','العلوم']]},
-{t:'p', h:`<b>A civilization of variety.</b> Mesopotamia had many languages and cultures, no geographic unity and no permanent capital, unlike uniform Egypt. What united it was the <b>script</b> and the <b>pantheon of more than 1,000 deities</b>. Its stories, like the Flood or the righteous sufferer, also appear in the Hebrew Bible because of early contacts, not direct copying.`},
+{t:'p', h:`<b>A civilization of variety.</b> Mesopotamia had many languages and cultures, no geographic unity and no permanent capital, unlike uniform Egypt. What united it was the <b>script</b> and the <b>pantheon of more than 1,000 deities</b>. Since the Assyriologist <b>Benno Landsberger</b> (1926), scholars insist on judging Mesopotamia <b>as an independent world</b>, by its own concepts rather than ours: cultural relativism, as in Unit 1. Its stories, like the Flood or the righteous sufferer, also appear in the Hebrew Bible because of early contacts, not direct copying.`},
 {t:'tip', h:`These achievements are your strongest evidence in the "Greece is the cradle" essay: base 60, the zodiac, law codes, cities and writing all came before Greece.`},
 {t:'ar', h:`النظام الستيني (60 ثانية و360 درجة)، الأبراج، أقدم القوانين (إيبلا وحمورابي)، الزقورات، وأدب عظيم مثل ملحمة جلجامش.`}
 ]},
@@ -118,6 +121,12 @@ sections:[
 {t:'tip', h:`The empires and Hammurabi details come from the BAHS study guide, not your slides. Use them as extra evidence; the slides’ social pyramid is the core.`},
 {t:'h3', h:'How the world forgot and rediscovered Mesopotamia'},
 {t:'p', h:`For almost 2,000 years before excavations began (about 1840), knowledge came from only three sources: <b>the Bible</b>, <b>Greek and Roman authors</b> (Herodotus saw Babylon; Xenophon marched through; Ctesias and Diodorus spread fables about Ninus, Semiramis and Sardanapalus), and <b>Berosus</b>, a Babylonian priest who wrote the <i>Babyloniaka</i> in Greek (3 books, including the myth of Oannes, half fish and half man, who taught writing, law and farming).`},
+{t:'cards', items:[
+['The Bible','Mentions Mesopotamia mainly where its kings changed Israel\u2019s and Judah\u2019s history: the deportations of Tiglath-pileser III, Shalmaneser V and Sennacherib, and the Babylonian Exile under Nebuchadrezzar II. Plus the Tower of Babel.'],
+['Berosus\u2019s three books','1: the world\u2019s beginnings and Oannes (in cuneiform U\u2019anna, another name of Adapa, the bringer of civilization). 2: the king list up to Nabonassar (747–734 BCE), with kings before the Flood ruling "18 sars" (64,800 years) and the Flood hero Xisuthros (Ziusudra). 3: history down to his own time. His king list matches the Sumerian king list.'],
+['The rift between East and West','Xenophon called the ruins of Nineveh "Mespila", probably just the local Aramaean word for "ruins". Yet the East never forgot: when Benjamin of Tudela, a Spanish rabbi, travelled in 1160–1173, Jews and Muslims knew that the mounds opposite Mosul were Nineveh and where the prophet Jonah\u2019s grave was.'],
+['The first European visitors','The Italian Pietro della Valle correctly identified the ruins of Babylon and brought the first cuneiform bricks to Europe; later Carsten Niebuhr, Claudius James Rich and Sir Robert Ker Porter followed.']]},
+{t:'tip', h:`"Mespila" is a perfect Orientalism example (Unit 2): the West had forgotten Mesopotamia so completely that its own famous city became a word for "ruins", while local people had kept the memory all along.`},
 {t:'table', head:['Phase','What happened'], rows:[
 ['1. Classic digs (from 1842)','French at Nineveh and Khorsabad, English at Nineveh and Nimrud: Assyrian bull colossi, wall reliefs, Ashurbanipal’s library. From 1877 the French at Telloh rediscovered the Sumerians; then Susa, Nippur, Babylon, Ashur, Uruk, Ur.'],
 ['2. The provinces (from 1925)','Nuzu (4,000+ tablets), Mari, the Diyala sites, Ugarit, Alalakh; Danish digs in Bahrain linked Mesopotamia with the Indus; Ebla (Italy, from 1967) gave thousands of 24th-century BCE tablets.'],

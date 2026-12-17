@@ -3,6 +3,7 @@ id:'origins', n:3, title:'From Caves to Cities', short:'Prehistory to civilizati
 blurb:'The Stone Age, the farming revolution, what "civilization" means, and why it was born in the Bronze Age river valleys.',
 hook:`Twelve thousand years ago nobody had a house, a king or a book. Then someone planted a seed. This unit follows the dominoes that fell from that seed all the way to the first cities. It is the full answer to the 2025 essay "was agriculture a turning point?"`,
 exam:['Final 2025 essay: agriculture as a turning point'],
+src:[['What is civilisation? How did civilisation begin in Mesopotamia? Features 1–13 (12 photos)','slides'],['Mesopotamia reading: the definition of a city','pdf'],['Stone Age handout','drive'],['Chapter 2 Prehistoric Age slides','drive'],['Timeline abbreviations; The Bronze Age (lecture slides)','drive']],
 sections:[
 {title:'Reading dates: BC, AD, BCE, CE', ar:'قراءة التواريخ', blocks:[
 {t:'table', head:['Label','Stands for','How it counts'], rows:[

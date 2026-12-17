@@ -344,3 +344,10 @@ th{background:var(--soft2);font-weight:700}
 .hits b{display:block;color:var(--lapis-ink);font-size:15.5px}
 .hits span{font-size:14.5px}
 .hits mark{background:var(--clay-soft);color:inherit;border-radius:4px;padding:0 2px}
+
+/* unit sources */
+.srcs{margin-top:14px;color:#fff;font-size:14.5px}
+.srcs summary{cursor:pointer;font-weight:700;opacity:.92;min-height:32px;display:inline-flex;align-items:center}
+.srcs ul{margin:8px 0 0;padding:12px 16px;list-style:none;background:rgba(0,0,0,.18);border-radius:12px;display:grid;gap:6px}
+.srcs li b{display:inline-block;min-width:8.5em;font-size:12.5px;padding:1px 8px;border-radius:8px;background:rgba(255,255,255,.16);margin-right:6px}
+.srcs li.extra{opacity:.8}

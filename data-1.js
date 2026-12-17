@@ -4,6 +4,7 @@ id:'culture', n:1, title:'Culture, Society & Norms', short:'Culture & norms', ar
 blurb:'What culture is, how it differs from society, and the invisible rules (norms) that run every group.',
 hook:`Why do Moroccans eat with the right hand, kiss cheeks to greet, and find some things "normal" that a New Yorker finds strange? Nobody voted on these rules. You absorbed them. This unit is about that invisible software, and it is the whole of Part I of your exam.`,
 exam:['Final 2025 Part I','Make-up 2025 Part I'],
+src:[['Introduction to Culture (lecture slides)','drive'],['2025 final and make-up exam papers','drive'],['Study guide: culture, values, norms, folkways and mores','extra']],
 sections:[
 {title:'Society vs culture', ar:'المجتمع مقابل الثقافة', blocks:[
 {t:'p', big:1, h:`Start with a simple picture. Imagine a city full of people who live near each other, go to the same schools, obey the same government and shop in the same markets. That group of people is a <b>society</b>. Now look at <i>how</i> they live: what they eat, how they greet, what they think is polite, what they believe is right. That way of living is their <b>culture</b>.`},
@@ -165,6 +166,7 @@ id:'lenses', n:2, title:'Ethnocentrism, Eurocentrism & Orientalism', short:'Euro
 blurb:'The lenses that distort how we see other cultures, from ethnocentrism to Said’s Orientalism and Gramsci’s hegemony.',
 hook:`Who decided that history "starts in Greece" and that the East is "backward"? This unit gives you the critical tools (Boas, Said, Gramsci, Hall, Bahrani) that turn a plain essay into a top-mark essay. You will use them on every civilization after this.`,
 exam:['Final 2025 essay: Greece is Eurocentric'],
+src:[['Eurocentrism and Orientalism (lecture slides)','drive'],['Race, Scientific Racism and Racialization (lecture slides)','drive'],['Your RIGC page: Athens vs Mesopotamia as the cradle (1 photo)','notes'],['2025 final exam essay question','drive']],
 sections:[
 {title:'Ethnocentrism vs cultural relativism', ar:'المركزية الإثنية مقابل النسبية الثقافية', blocks:[
 {t:'p', big:1, h:`Remember the British and Moroccans who each think they are "normal" (Unit 1)? Turn that feeling into a way of judging others and you get ethnocentrism.`},

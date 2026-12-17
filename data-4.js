@@ -3,6 +3,7 @@ id:'egypt', n:5, title:'Ancient Egypt', short:'Egypt', ar:'مصر القديمة
 blurb:'The gift of the Nile: Narmer, the three kingdoms, pyramids and the Valley of the Kings, Ma’at, mummies and the weighing of the heart.',
 hook:`Ninety-seven percent of Egypt is desert. It should have stayed empty. Instead, one river that flooded on time every single year created the longest-lasting civilization of the ancient world, and a religion obsessed with order, rebirth and eternal life.`,
 exam:['Greece essay: evidence','Norms paragraph: Ma’at'],
+src:[['Ancient Egypt, sections 4 and 5 (14 pages)','pdf'],['Ancient Egypt study notes','pdf'],['Egypt slides: the three kingdoms, society, religion, mummification, calendar, Egypt vs Mesopotamia (13 photos)','slides']],
 sections:[
 {title:'The gift of the Nile', ar:'هبة النيل', blocks:[
 {t:'quote', h:`Egypt is the "gift of the Nile".`, by:'Herodotus, the Greek historian, reporting how the Egyptians saw their land'},

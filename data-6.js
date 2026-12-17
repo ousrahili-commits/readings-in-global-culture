@@ -3,6 +3,7 @@ id:'china', n:8, title:'Early China', short:'China', ar:'الصين القديم
 blurb:'Isolation and two great rivers, the dynasties from Shang to Han, family and ancestors, characters, Confucianism and the Silk Road.',
 hook:`For thousands of years China did not know Europe existed, and it believed it was the centre of the world. Cut off by mountains, deserts and ocean, it built a civilization around the family, harmony and the wisdom of Confucius. The 2025 make-up essay asked exactly why it turned out so distinctive.`,
 exam:['Make-up 2025 essay: distinctive Chinese civilization'],
+src:[['General Introduction to Early China (13 pages)','pdf'],['Early China notes','pdf'],['China slides: geography, dynasties, social structure, family, Confucianism, the Silk Road, women (29 photos)','slides']],
 sections:[
 {title:'Introduction: the name and the idea of "Chinese-ness"', ar:'مقدمة', blocks:[
 {t:'list', items:[`The name <b>"China"</b> comes from the Sanskrit <i>Cina</i>, derived from the Qin dynasty (pronounced "Chin"), rendered <i>Cin</i> by the Persians and spread through trade on the <b>Silk Road</b>.`,`Chinese civilization is about <b>5,000 years old</b>. It began in the <b>Huang He (Yellow River)</b> and <b>Yangtze</b> basins, where farmers’ settlements grew into the first towns and "national unions".`,`The rise of Chinese civilization meant organising very different groups around shared beliefs, <b>first by force</b>, then by defining what it meant to be Chinese. This self-consciousness of "Chinese-ness" first appeared in the <b>Eastern Zhou</b> (770–221 BCE), when a "<b>hundred schools</b>" of philosophy debated human nature, proper conduct and the ideal ruler. Later dynasties measured themselves against this period.`]},
@@ -168,6 +169,7 @@ id:'islam', n:9, title:'The Islamic Golden Age', short:'Islamic civilization', a
 blurb:'How Muslims preserved, advanced and passed on knowledge: Baghdad, the House of Wisdom, algebra, hospitals, Ibn Rushd, and al-Andalus from 711 to 1492.',
 hook:`When Europe had lost most Greek science, scholars in Baghdad were translating Aristotle, inventing algebra and running free hospitals. This unit shows Islamic civilization as the bridge of world knowledge, and it answers the make-up essay on the "incredible Islamic legacy" in Spain and Portugal.`,
 exam:['Make-up 2025 essay: the Islamic legacy in Iberia','Greece essay: preservation'],
+src:[['Contributions of Muslims to World Civilization, chapter 10','pdf'],['Contributions of Muslims notes','pdf'],['Your notes: theology vs culture, three factors, philosophy, medicine, agriculture, literature, music (2 photos)','notes'],['Coursepack: Islamic Culture in Spain','drive']],
 sections:[
 {title:'Which "Islam" are we studying?', ar:'أي إسلام ندرس؟', blocks:[
 {t:'vs', a:['Islam as a theology',`<p>The religion itself, based on its texts: the <b>Quran</b> and the <b>Sunnah</b>.</p>`], b:['Cultural and historical Islam',`<p>The <b>practices</b> and the <b>civilization</b> built by Muslim societies, and the history of Muslim <b>power</b>. This is what the course studies.</p>`]},
@@ -185,6 +187,8 @@ sections:[
 ['Cordoba (Spain)','The rival Umayyad caliphate of Abd al-Rahman: a wealthy centre where Jews, Christians and Muslims studied together. Its library held up to 400,000 volumes.'],
 ['Cairo','Founded by the Fatimid dynasty; home of a great university and the Hall of Wisdom.']]},
 {t:'p', h:`Exchange went everywhere: new foods reached Europe (<b>sugar, rice, oranges</b>), Arabic and Persian words entered European languages (<b>mattress, sofa, pajamas</b>), and in the 12th century Greek and Arabic texts were translated into <b>Latin</b>.`},
+{t:'table', head:['English word','Comes from'], rows:[['Sugar','Arabic <i>al-sukkar</i> (السكر)'],['Rice','Arabic <i>al-ruzz</i> (الرز)'],['Orange','Arabic <i>naranj</i> (نارنج)'],['Mattress, sofa','Arabic'],['Pajamas, tambourine','Persian'],['1, 2, 3…','The "Arabic numerals", brought to Europe by Muslims']]},
+{t:'list', items:[`Only a <b>minority</b> of Muslims came from Arabia: Persians, Egyptians, North Africans, Turks and others all built "Islamic civilization".`,`Gifts crossed borders: the Abbasid caliph <b>Harun al-Rashid</b> (the fifth Abbasid caliph, with a lavish court at Baghdad) sent a jewelled water jug to <b>Charlemagne</b>, emperor of the Holy Roman Empire.`,`An 11th-century Arab historian called Baghdad "a city with no equal in the world". The Great Mosque of <b>Samarra</b> has a famous <b>spiral minaret</b> that the muezzin climbs from the outside.`]},
 {t:'ar', h:`ثلاثة أسباب: الاستفادة من الحضارات الأخرى، التجارة، والمراكز الثقافية مثل بيت الحكمة. وثلاث مدن: بغداد المدوّرة، قرطبة، والقاهرة.`}
 ]},
 {title:'The mosque', ar:'المسجد', blocks:[
@@ -196,10 +200,11 @@ sections:[
 {t:'mem', h:`<b>Min-bar</b> = a "bar" you climb to speak (pulpit). <b>Mih-rab</b> = the niche that <b>r</b>eveals the <b>direction</b> of prayer.`}
 ]},
 {title:'Scholarship and philosophy', ar:'العلم والفلسفة', blocks:[
+{t:'quote', h:`"The ink of scholars is more precious than the blood of martyrs."`, by:'A saying of the Prophet Muhammad quoted in your chapter: learning was a religious value'},
 {t:'p', h:`With <b>Arabic</b> as the common language of science, rulers funded great institutions: the <b>House of Wisdom</b> in Baghdad, founded by <b>Caliph al-Ma'mun in 830</b> to translate Greek, Persian and Indian texts; Cairo's Hall of Wisdom; Cordoba's huge library.`},
 {t:'cards', items:[
-['Al-Kindi','Arab philosopher who distinguished rational inquiry from divine revelation.'],
-['Ibn Sina (Avicenna)','Persian polymath who used Greek reason and logic to prove religious truths, such as the immortality of the soul; deeply influenced medieval Europe.'],
+['Al-Kindi','9th-century Arab philosopher: humans have <b>two sources of knowledge, reason and revelation</b>. Reason helps us understand faith, but some truths, like the resurrection on the Day of Judgment, can be known only through God\u2019s word.'],
+['Ibn Sina (Avicenna)','Persian, Islam\u2019s most famous philosopher (early 11th century): all knowledge comes from God, and truth is known through both revelation and reason; he gave a logical proof that the soul is immortal. Widely translated; deeply influenced medieval Europe.'],
 ['Ibn Rushd (Averroes)','The voice of rational, "secular" thought in your notes; commented on Aristotle and defended philosophy.']]},
 {t:'h3', h:'The great debate'},
 {t:'vs', a:['Al-Ghazali',`<p><b>The Incoherence of the Philosophers</b>: an attack on the philosophers who followed Aristotle.</p>`], b:['Ibn Rushd',`<p><b>The Incoherence of the Incoherence</b>: a reply defending philosophy and reason.</p>`]},
@@ -210,7 +215,8 @@ sections:[
 {title:'Mathematics, science and geography', ar:'الرياضيات والعلوم والجغرافيا', blocks:[
 {t:'cards', items:[
 ['Algebra','Al-Khwarizmi, working at the House of Wisdom in the 9th century: "the father of algebra". The word comes from his book; its Latin translation became a standard European university textbook.','الجبر'],
-['Numbers and zero','Al-Khwarizmi popularised Hindu-Arabic numerals (1, 2, 3…), fractions and decimals, and the Indian concept of zero (Arabic sifr, "empty"), making calculation far easier.','الصفر'],
+['Numbers and zero','Al-Khwarizmi popularised Hindu-Arabic numerals (1, 2, 3…), fractions and decimals, and the Indian concept of zero (Arabic sifr, "something empty"), making calculation far easier: without zero you could not tell 123 from 1,230.','الصفر'],
+['How algebra works','It solves problems with unknown numbers: in 7x + 4 = 25, x = 3. The House of Wisdom also translated Euclid\u2019s geometry and Indian mathematics before adding its own work.','مثال'],
 ['Astronomy','Improved the astrolabe for navigation and prayer times; calculated prayer times and Ramadan; located Makkah; recognised that the Earth rotates and questioned geocentrism.','الفلك'],
 ['Zoology','Treatises on animal anatomy, zoological gardens; al-Jahiz proposed early ideas of animal evolution in the 800s.','علم الحيوان'],
 ['Water engineering','Restored and expanded dams, aqueducts, canals, 50-foot underground wells and waterwheels (Hama, Syria).','هندسة المياه'],
@@ -232,12 +238,14 @@ sections:[
 {t:'cards', items:[
 ['Agriculture (notes)','Crop rotation; dams and wells; new crops spread west (sugar, rice, oranges).','الزراعة'],
 ['Paper and books','Papermaking learned from the Chinese in the 8th century; leather-bound books with gold illumination and miniature paintings; over 100 bookshops on Baghdad’s Papersellers’ Street.','الكتب'],
-['One Thousand and One Nights','A multicultural story collection (Arabian Nights), in your notes as a literary landmark.','ألف ليلة وليلة'],
+['One Thousand and One Nights','In your notes. Also called Arabian Nights: stories from India, Persia and the Middle East, framed by a wife telling her husband a new tale every night. Aladdin, Ali Baba and Sinbad were added later by a European translator.','ألف ليلة وليلة'],
 ['Ibn Tufail','Andalusian philosopher-novelist (Hayy ibn Yaqzan), in your notes under literature.','ابن طفيل'],
-['Poetry','Arab poetry, Persian epics, historical prose, and mystical Sufi poetry by Rabi’a (8th century) and Rumi (13th century).','الشعر'],
-['Art','Religious art avoided human and animal images; instead arabesque (floral patterns), geometric designs and calligraphy, the highest art form, used for the Quran, mosques, pottery, coins and metalwork.','الفن'],
+['Poetry','Arab poetry of love, praise and wit; Persians introduced epic poems; prose replaced poetry for history. Sufi (mystical) poetry by Rabi’a (8th century) and Rumi (13th century), whose six-volume Persian poem made his tomb in Konya, Turkey, a place of pilgrimage.','الشعر'],
+['Art','Religious art avoided human and animal images (only God creates life); instead arabesque (stems, leaves, flowers), geometric designs built from circles, triangles, squares and hexagons drawn with rulers and compasses, and calligraphy, the highest art form, angular or flowing cursive, on the Quran, mosques, pottery, tiles, swords and coins.','الفن'],
+['Textiles','Wool, linen, silk and cotton, dyed and embroidered with gold thread; clothes showed rank, and fine cloth served as palace awnings and carpets.','النسيج'],
 ['Music: Ziryab','In 822 the Baghdad musician Ziryab settled in Cordoba and founded Europe’s first music conservatory, blending Arab and Spanish traditions with the oud (lute), drums and flutes.','زرياب'],
-['Recreation','Polo ("the sport of kings") adopted from Persia; chess, from India via Persia, refined and played by men, women and enslaved players, then introduced to Europe.','الشطرنج والبولو']]},
+['Recreation','Polo ("the sport of kings"), learned from the Persians; Abbasid rulers raised Arabian horses for it. Chess, probably invented in India, reached the Muslim world from Persia in the mid-600s; caliphs invited champions, including women and slaves, to play. "Checkmate": the king cannot move without being captured. Muslims refined both and brought them to Europe.','الشطرنج والبولو']]},
+{t:'p', h:`<b>How your chapter ends:</b> Europe owed a great debt to Islamic civilization, but by the 11th century much of Christian Europe saw Islam as an enemy, which led to the <b>Crusades</b>.`},
 {t:'ar', h:`الورق من الصين، ألف ليلة وليلة، ابن طفيل، الخط العربي والزخرفة، زرياب في قرطبة، والشطرنج والبولو إلى أوروبا.`}
 ]},
 {title:'Al-Andalus: Islamic Spain (711–1492)', ar:'الأندلس', blocks:[

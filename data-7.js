@@ -3,6 +3,7 @@ id:'gender', n:10, title:'Gender & Myths', short:'Gender & myths', ar:'النو�
 blurb:'Sex vs gender, norms, patriarchy and stereotypes, then the myths that carried gender norms: Prometheus, Pandora, Zeus, Eve, Isis, Nüwa, and women in Greece and Rome.',
 hook:`A boy and a girl are born. At birth the only difference is their sex. Then society hands them different roles, clothes, rights and stories. This unit gives you the concepts to analyse that, and the myths (Greek, Biblical, Egyptian, Chinese) your professors used to show gender norms at work.`,
 exam:['Likely Part I concept','Myths and norms essay'],
+src:[['Gender (lecture slides)','drive'],['Gender in Ancient Greece and Rome','drive'],['Prometheus and Zeus summary; Zeus worksheet','drive'],['Pandora; Pandora study questions','drive'],['Genesis 3: Eve and the serpent','drive'],['The Myth of Isis and Osiris','drive'],['Chinese creation myth packet','drive']],
 sections:[
 {title:'Sex vs gender', ar:'الجنس مقابل النوع الاجتماعي', blocks:[
 {t:'table', head:['','SEX','GENDER'], rows:[

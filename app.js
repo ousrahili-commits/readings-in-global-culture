@@ -32,7 +32,7 @@ function paintNav(){
   const cur = (location.hash||'#home').slice(1);
   $('#nav').innerHTML = `<a href="#home" class="${cur==='home'?'on':''}"><span class="n">★</span><span>Start here</span></a>
   <h4>Units</h4>` + U.map(u=>`<a href="#${u.id}" class="${cur===u.id||cur.startsWith(u.id+'-')?'on':''}"><span class="n">${u.n}</span><span>${u.short||u.title}</span><span class="p"><i style="width:${pct(u)}%"></i></span></a>`).join('') +
-  `<h4>Exam tools</h4><a href="#exam" class="${cur==='exam'?'on':''}"><span class="n">✎</span><span>Exam room</span></a>
+  `<h4>Exam tools</h4><a href="#exam" class="${cur==='exam'||cur.startsWith('exam-')?'on':''}"><span class="n">✎</span><span>Exam room</span></a>
   <a href="#mock" class="${cur==='mock'?'on':''}"><span class="n">?</span><span>Mock exam</span></a>
   <a href="#glossary" class="${cur==='glossary'?'on':''}"><span class="n">A</span><span>Glossary</span></a>`;
   const on = $('#nav a.on'); if (on && innerWidth < 960) on.scrollIntoView({block:'nearest',inline:'center'});
@@ -138,6 +138,7 @@ function unitView(u){
     <div class="k"><span class="bignum">${u.n}</span><div><h1>${u.title}</h1><span class="ar">${u.ar}</span></div></div>
     <p class="hook">${u.hook}</p>
     <div class="chips">${(u.exam||[]).map(e=>`<span class="chip hot">${e}</span>`).join('')}<span class="chip">${u.sections.length} sections</span><span class="chip">${u.quiz?.length||0} quiz questions</span></div>
+    ${u.src?`<details class="srcs"><summary>Built from ${u.src.filter(x=>x[1]!=='extra').length} of your course files${u.src.some(x=>x[1]==='extra')?' + extra reading':''}</summary><ul>${u.src.map(x=>`<li class="${x[1]}"><b>${({slides:'Slide photos',pdf:'Lecture PDF',notes:'Class notes',drive:'Prof\u2019s Drive',extra:'Extra'})[x[1]]}</b> ${x[0]}</li>`).join('')}</ul></details>`:''}
   </div></section>
   <nav class="toc" aria-label="Sections">${u.sections.map((s,k)=>`<a href="#${u.id}-${k+1}">${k+1}. ${s.title}</a>`).join('')}<a class="go" href="#${u.id}-practice">Practice</a></nav>
   ${u.sections.map((s,k)=>`<section class="sec" id="${u.id}-${k+1}"><div class="wrap"><h2><span><span class="sn">${k+1}.</span> ${s.title}</span>${s.ar?`<span class="ar">${s.ar}</span>`:''}</h2>${s.blocks.map(blk).join('')}</div></section>`).join('')}

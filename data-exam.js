@@ -140,6 +140,16 @@ sections:[
 ['1978 CE','Said’s Orientalism',''],
 ['1984 CE','Lyotard’s The Postmodern Condition','']]}
 ]},
+{title:'Every file this site is built from', ar:'كل المصادر', blocks:[
+{t:'p', h:`Your professors\u2019 lecture files come first. Every unit header has a "Built from" list you can open.`},
+{t:'table', head:['Source','How many','Used in'], rows:[
+['<b>Lecture PDFs</b> (the WhatsApp zips)','11 different PDFs (15 files, 4 were duplicates)','Mesopotamia, Egypt, Greece, China, Islam; civilization features'],
+['<b>Slide photos</b> taken in class','59 photos','Civilization features (12), Mesopotamia (5), Egypt (13), China (29)'],
+['<b>Your handwritten class notes</b>','6 photos in the zips + 2 sent separately','Islam (2), Greek democracy (4), Socrates, Plato and Aristotle (2)'],
+['<b>Professor Rhouni\u2019s Drive folder</b>','22 files','The only source for Culture & norms, Eurocentrism, Gender & myths and the Enlightenment; also the 2025 exam papers'],
+['<b>The study guide PDF</b> (BAHS)','1 file','Rome, and the extra Greek sections (Classical Age, Greek culture)']]},
+{t:'tip', h:`Every slide photo and every lecture PDF was checked against this site line by line. Units 1, 2, 10 and 11 have no slides in the zips, so they come from the lecture slides in your professor\u2019s Drive.`}
+]},
 {title:'What this site could not cover', ar:'ما لم يُغطَّ', blocks:[
 {t:'p', h:`<b>Now covered:</b> the two Drive files that would not open earlier. "Chap 2 Prehistoric Age.ppt" is in Unit 3 (definitions, Cro-Magnons, the wheel and sail, the traditional economy, the Paleolithic vs Neolithic chart). "archive (13).zip" held one new reading, "From Enlightenment to Postmodern", now in Unit 9 (Islamic Spain) and the new Unit 11; its other five files were the readings already used.`},
 {t:'warn', lab:'Still missing: check these yourself', h:`<ul><li><b>Points 3 and 9</b> of the slide list of civilization features: they are not in the photos, the Chapter 2 slides or the coursepack. Most likely surplus and trade; ask a classmate with the full slides.</li><li><b>Rome</b> is not in your professors’ slides: Unit 7 builds it from the study guide (Units 5.3–5.4) and standard history. The same goes for the Classical Age and Greek culture sections of Unit 6 (Persian Wars to Alexander; gods, games, theatre, art and science).</li><li><b>High vs low culture</b>: only the postmodern section of the coursepack mentions it, so Unit 1 adds the definitions from standard sociology.</li><li>The coursepack lists <b>YouTube videos</b> for the Islamic Spain, modern and postmodern sections; this site cannot show them.</li></ul>`}

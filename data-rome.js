@@ -3,6 +3,7 @@ id:'rome', n:7, title:'Ancient Rome', short:'Rome', ar:'روما القديمة'
 blurb:'From a small city to an empire around the whole Mediterranean, Morocco included: the Republic, Caesar and Augustus, Roman society and women, gods, games, law and engineering.',
 hook:`Rome started as a small town on the river Tiber and ended up ruling every coast of the Mediterranean, including northern Morocco. It took Greek culture, added law, roads and concrete, and passed it all to Europe and the Islamic world. This unit tells the whole story, and shows why a "Greece → Rome → Europe" line is too simple.`,
 exam:['Study guide (BAHS): Units 5.3 and 5.4','Links to gender and Eurocentrism'],
+src:[['Study guide, Units 5.3–5.4','extra'],['Gender in Ancient Greece and Rome','drive']],
 sections:[
 {title:'From a small town to a world power', ar:'من بلدة صغيرة إلى قوة عالمية', blocks:[
 {t:'warn', lab:'Where this unit comes from', h:`Your professors' slides do not have a Rome lecture, and the 2025 papers never asked about Rome. This unit comes from the study guide (Units 5.3 and 5.4) plus standard history. Learn it for comparisons ("Greece vs Rome", "women in Greece and Rome") and for Eurocentrism essays.`},
