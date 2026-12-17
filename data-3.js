@@ -1,0 +1,170 @@
+UNITS.push({
+id:'mesopotamia', n:4, title:'Mesopotamia', short:'Mesopotamia', ar:'بلاد الرافدين',
+blurb:'The world’s earliest civilization: clay, cuneiform, the first cities, a thousand gods, the Tower of Babel and Gilgamesh.',
+hook:`A land with almost no stone, no wood and no metal, where floods were violent and unpredictable. And yet here, between two rivers, people built the first cities, invented writing and wrote the first great epic. How? Clay, canals and a lot of organisation.`,
+exam:['Greece essay: your best evidence','Agriculture essay'],
+sections:[
+{title:'The land between the rivers', ar:'أرض ما بين النهرين', blocks:[
+{t:'def', term:'Mesopotamia', ar:'بلاد ما بين النهرين', h:`From a Greek word meaning "between rivers": the land between the Tigris and the Euphrates. Broadly, eastern Syria, south-eastern Turkey and most of Iraq. The region where the world's earliest civilization developed.`},
+{t:'cards', items:[
+['Two rivers','The Tigris (about 1,900 km) and Euphrates (about 2,800 km) rise within 80 km of each other in eastern Turkey and flow south-east to the Persian Gulf, where they join as the Shatt al-Arab. The Arabs called them the rāfidān (twin rivers).','دجلة والفرات'],
+['North vs south','North of Baghdad is Al-Jazīrah ("the Island"); south of it lies Babylonia, named after Babylon. The south is flat alluvial land with marshes (hawrs) that sheltered refugees.','الشمال والجنوب'],
+['Dangerous floods','The plain is so flat that silt raises the riverbeds; rivers overflow and even change course unless held by dikes. Floods were violent and unpredictable, unlike the calm Nile.','الفيضانات']]},
+{t:'h3', h:'Why irrigation was everything'},
+{t:'p', h:`Rainfall in the southern plain is too low: the ground is hard and dry at least 8 months a year. Farming began in the higher-rainfall hills around Mesopotamia in the 10th millennium BCE, but in the heart of Mesopotamia it only became possible after <b>artificial irrigation</b> was invented, bringing water through a branching network of canals. With irrigation and drainage, the extremely fertile south became a land of plenty and overtook the north around 4000 BCE.`},
+{t:'p', h:`The first irrigation was probably not canals: floodwater was dammed into basins next to the fields. Canals came later, when land near the river could no longer feed everyone.`},
+{t:'h3', h:'Rich in food, poor in raw materials'},
+{t:'vs', a:['Plenty',`<p>Grain, vegetables, meat, leather, wool, horn, fish, dates, reeds: easily produced in surplus for export. Bitumen springs at Hīt.</p>`], b:['Missing',`<p><b>Wood, stone and metal</b> were rare or absent. Date-palm wood is only good for rough beams; metal and precious stones come from the mountains.</p>`]},
+{t:'p', h:`So southern Mesopotamia was <b>destined to be a land of trade</b> from the start, exchanging its surplus for metal, stone and timber.`},
+{t:'def', term:'Clay', ar:'الطين', h:`The raw material that epitomises Mesopotamian civilization: mud-brick architecture, clay figurines and pottery, and above all clay tablets for writing. No other civilization bears the stamp of clay like Mesopotamia.`},
+{t:'p', h:`Because fuel was short, bricks were mostly sun-dried mud, not baked. Buildings were vulnerable to weather and constantly rebuilt, so layers piled up into a <b>tell</b> (Arabic tall): a mound of settlement debris, the typical ruin of Mesopotamia.`},
+{t:'ar', h:`بلاد الرافدين = بين دجلة والفرات. أرض خصبة لكن بلا حجر ولا خشب ولا معادن، فكانت الزراعة بالري والتجارة ضرورة، والطين هو مادتها الأساسية.`}
+]},
+{title:'From the first farmers to the first cities', ar:'من القرى إلى المدن', blocks:[
+{t:'p', h:`Archaeologists followed step by step how people moved from hunter-gatherer to farmer to city-dweller. Dating uses comparison between sites (simpler = older) and, since the 1950s, <b>radiocarbon (carbon-14)</b> dating, which measures the decay of carbon-14 in wood, bone or plants (±200 years), refined by tree-ring dating (dendrochronology).`},
+{t:'time', items:[
+['10th–9th millennium BCE','Zawi Chemi Shanidar & Shanidar','Prepottery sites: querns for grinding grain, round huts (4 m), a cemetery with grave goods, copper beads, obsidian (proof of trade), domesticated sheep'],
+['undated','Karīm Shahir','Sickle blades with sheen from use (grain harvesting) and lightly fired clay figurines'],
+['about 6750 BCE','Qal’at Jarmo (east of Kirkuk)','A real village: 20–25 packed-clay houses, emmer and einkorn wheat, barley, goats, sheep, pigs, and the first certain pottery'],
+['about 1,000 years later','Hassuna and Tall Sawwan','The first villages in the plain itself. Tall Sawwan lay south of the rain-farming line, so it must have used irrigation'],
+['5th millennium BCE','"Cultures" named by pottery','Samarra, Halaf, Hassuna, Ubaid, Hajj Muhammad. First evidence of boats (model boat at Eridu, about 4000 BCE)'],
+['Ubaid period','The temple at Eridu','A shrine on a raised terrace, the prototype of the ziggurat; the same spot later held Enki’s ziggurat'],
+['4th millennium BCE','The birth of the city','Eridu, Uruk (Erech), Bad-tibira, Nippur, Kish'],
+['end of 4th millennium BCE','Writing: history begins','First tablets at Uruk (Level IV)']]},
+{t:'h3', h:'The most important development: the birth of the city'},
+{t:'p', h:`The book uses the definition you met in Unit 3: a centre for smaller settlements, with shrines, granaries and specialised crafts. Surveys by <b>Robert McCormick Adams</b> and <b>Hans Nissen</b> showed small settlements shrinking in number while large ones grew. The clearest sign is <b>Uruk</b>, with an almost explosive growth of buildings: temples (or assembly halls) up to 84 × 53 metres, built for gatherings of hundreds of people.`},
+{t:'ex', lab:'A clue in the pottery', h:`At Uruk archaeologists found masses of identical <b>beveled-rim bowls</b> of standard size. Their shape became the sign for <i>sila</i>, "litre". They may have been used to hand out food rations: the start of a system typical of Mesopotamian cities, where part of the population lived on food allocations from the state.`},
+{t:'h3', h:'Reading minds without writing'},
+{t:'p', h:`Before writing, we know Mesopotamian thought through four sources: <b>pottery decoration</b>, <b>care of the dead</b>, <b>sculpture</b> and <b>seals</b>. Graves with pots, a dog and a model boat at Eridu suggest a belief that life went on after death. Early figurines of women and men may be idols, offerings or fertility charms; nobody knows.`},
+{t:'vs', a:['Stamp seal',`<p>Northern Mesopotamia, Anatolia, Iran. First attested at Tepe Gawra.</p>`], b:['Cylinder seal',`<p>Southern Mesopotamia. A small stone cylinder carved in reverse and rolled on wet clay to mark property or make a document legally binding. Among Mesopotamia’s finest art and a key dating tool; copied by Egypt and the Indus.</p>`]},
+{t:'warn', h:`The book stresses that prehistory cannot tell us about ethnic groups or migrations: a new pottery style does not prove a new people. Only non-local finds (obsidian, lapis lazuli) prove contact, through trade.`},
+{t:'ar', h:`من قرى مثل جرمو (6750 ق.م) إلى أول المدن مثل أوروك وأريدو. أوروك نمت بشكل انفجاري، ومعبد أريدو هو أصل الزقورة.`}
+]},
+{title:'Cuneiform: the invention of writing', ar:'الكتابة المسمارية', blocks:[
+{t:'def', term:'Cuneiform', ar:'الخط المسماري', h:`From Latin and Middle French roots meaning "wedge-shaped". The writing system of the ancient Middle East, invented by the Sumerians around the end of the 4th millennium BCE (about 3200 BCE). Its importance is second only to the Phoenician-Greek-Latin alphabet.`},
+{t:'steps', items:[['Clay tokens','possible 3D ancestors used for accounting'],['Pictographic tablets','Uruk ledgers: drawings of goods + numbers + names'],['Wedges','clay is bad for curves; a reed pressed harder at the start makes a triangle "head"'],['Syllables','signs used for their sound: gi "reed" also for gi "to return"']]},
+{t:'list', items:[`The first records were <b>lists and ledgers of commodities</b> from Uruk: writing was born for accounting.`,`The <b>Akkadians</b>, Semitic people who arrived around the middle of the 3rd millennium, adopted the script for their very different language.`,`In the 2nd millennium, Akkadian became a <b>lingua franca</b> of the whole Middle East, so cuneiform became a universal medium of communication, used almost until the time of Christ.`,`<b>Sumerian</b> is an agglutinative language (prefixes and suffixes chained to a root) and cannot be linked to any known language family.`]},
+{t:'p', h:`Writing pervaded every aspect of life and created a highly developed <b>bureaucracy</b>, one of the most lasting legacies of the ancient Middle East. Under the Ur III dynasty, scribes kept accounts of thousands of cattle or tens of thousands of bundles of reeds.`},
+{t:'h3', h:'How cuneiform was rediscovered'},
+{t:'time', items:[
+['1602','Reports reach Europe of strange inscriptions at Persepolis (Persia)',''],
+['1700','Thomas Hyde, an Englishman, coins the term "cuneiform"',''],
+['18th century','Carsten Niebuhr distinguishes three scripts','Babylonian, Elamite and Old Persian'],
+['1802','Georg Friedrich Grotefend makes the first promising decipherment','Using kings’ names in Old Persian'],
+['19th century','Burnouf, Edward Hincks, Sir Henry Rawlinson','Decipherment becomes "Assyriology", named after the Assyrian tablets from Ashurbanipal’s library at Nineveh']]},
+{t:'ar', h:`المسمارية = كتابة على شكل أسافين، اخترعها السومريون حوالي 3200 ق.م للحسابات، ثم صارت لغة مراسلات الشرق الأوسط كله.`}
+]},
+{title:'What Mesopotamia achieved', ar:'إنجازات بلاد الرافدين', blocks:[
+{t:'cards', items:[
+['Mathematics','The sexagesimal (base-60) system, still used for time and angles because 60 divides so many ways: 60 seconds, 60 minutes, 360 degrees. Pythagoras’s rule was applied as early as the 18th century BCE.','الرياضيات'],
+['Astronomy','The zodiac and its signs; the Greek day of 12 "double-hours".','الفلك'],
+['Law','Sophisticated legal theory in collections of decisions ("codes"). The oldest evidence is from Ebla (Syria), about 2400 BCE; the best known is the Code of Hammurabi. They repeat the ruler’s concern for the weak, the widow and the orphan.','القانون'],
+['Engineering','Ziggurats (temple towers resembling pyramids) and irrigation; at Uruk an artificial stone, a forerunner of concrete, whose secret was lost.','الهندسة'],
+['Administration','Writing created a bureaucracy able to manage huge estates.','الإدارة'],
+['Literature','One of its finest achievements: myths, epics, hymns, lamentations, wisdom literature, the Epic of Gilgamesh.','الأدب'],
+['Art','Peaks: the art of Uruk IV, Akkadian seal engraving, Ashurbanipal’s reliefs. (The book admits nothing matches the sophistication of Egyptian art.)','الفن'],
+['Science, of a kind','Endless, careful lists and classifications aiming to include everything, but no general scientific laws, unlike Greek science.','العلوم']]},
+{t:'p', h:`<b>A civilization of variety.</b> Mesopotamia had many languages and cultures, no geographic unity and no permanent capital, unlike uniform Egypt. What united it was the <b>script</b> and the <b>pantheon of more than 1,000 deities</b>. Its stories, like the Flood or the righteous sufferer, also appear in the Hebrew Bible because of early contacts, not direct copying.`},
+{t:'tip', h:`These achievements are your strongest evidence in the "Greece is the cradle" essay: base 60, the zodiac, law codes, cities and writing all came before Greece.`},
+{t:'ar', h:`النظام الستيني (60 ثانية و360 درجة)، الأبراج، أقدم القوانين (إيبلا وحمورابي)، الزقورات، وأدب عظيم مثل ملحمة جلجامش.`}
+]},
+{title:'Religion: cities as homes of the gods', ar:'الدين: المدن بيوت الآلهة', blocks:[
+{t:'p', big:1, h:`Mesopotamia was <b>polytheist</b>: people believed in more than one god. For the Sumerians, a city was not just a human settlement: it was founded and <b>owned by the gods</b>, a "divine home".`},
+{t:'table', head:['God','Role'], rows:[
+['Anu','Sumerian sky god'],['Assur / Ashur','Supreme god of the Assyrians'],['Enlil','Sumerian lord of the air (atmosphere), Anu’s son, king of the gods'],['Enki','Sumerian god of wisdom (also medicine and the sea)'],['Ereshkigal','Sumerian goddess of the underworld'],['Gula','Goddess of health and healing'],['Inanna (later Ishtar)','Goddess of love, fertility and war'],['Marduk','Babylonian king of the gods'],['Nabu','Babylonian god of writing, Marduk’s son'],['Nanna','Sumerian moon god'],['Nanshe','Goddess of social justice'],['Nergal','God of war'],['Ninhursag','The Mother Goddess'],['Ninkasi','Goddess of beer and brewing'],['Nisaba','Goddess of writing and accounts'],['Utu-Shamash','Sumerian sun god']]},
+{t:'list', items:[`<b>Eridu</b> was celebrated as the first city to descend from the heavens into the primordial waters.`,`The gods came to live among men in the <b>ziggurats</b>, and each city was the dwelling of a god: Enki (wisdom, medicine, sea), Enlil (atmosphere), Inanna/Ishtar (sexual love).`,`People believed their gods were <b>city builders</b> like them. The slide calls <b>Enki</b> the chief god, patron of metal workers, technicians, physicians, leather workers, potters, irrigation technicians, barbers and builders.`,`This development caused wars, bloodshed and destruction, and was seen as a <b>separation between the profane and the divine</b> (man and gods).`]},
+{t:'warn', h:`One slide says Enlil was "king of the gods", another says Enki was "the chief god". Write: <b>Enlil = king of the Sumerian gods</b>; <b>Enki = god of wisdom, patron of crafts and builders, and of Eridu</b>; <b>Marduk = later Babylonian king of the gods</b>.`},
+{t:'h3', h:'The Tower of Babel'},
+{t:'p', h:`The Tower of Babel is a symbol of the <b>struggle or envy between man and the gods</b>, as the ziggurat replaced the mountain (the palace or sacred dwelling of the gods). In the Bible it was built in the land of <b>Shinar (Babylonia)</b> after the Flood, nearly 4,200 years ago. According to Genesis, the Babylonians had three objectives:`},
+{t:'cards', items:[
+['1. To reach heaven','A tower this high was an attempt to encroach on God’s territory and become equal with the divine.'],
+['2. To make a name for themselves','A mighty city and a tower "with its top in the heavens": immortal fame, self-glorification, independence from God through technology.'],
+['3. To prevent dispersion','They refused to scatter, out of existential fear (the Great Flood, the unknown), political ambition (consolidating power) and technological pride (an "anchor" landmark).']]},
+{t:'p', h:`This challenged God's command to Noah after the Flood: "Be fruitful and multiply, and fill the earth" (Genesis 9:1). Because of human pride and disobedience, God confused the workers' language so they could not understand each other, and scattered them over the earth. The city was never completed.`},
+{t:'h3', h:'A dark afterlife'},
+{t:'p', h:`For Mesopotamians the dead stumbled through constant inky blackness, hot and dusty, suffering thirst and hunger, whether they had been good or bad. Everything they owned stayed behind. Compare Egypt's lush green paradise (Unit 5): a harsh, unpredictable environment produced a pessimistic, fatalistic religion, an interest in predicting the future, and gods seen as arbitrary.`},
+{t:'ar', h:`الآلهة كثيرة، وكل مدينة بيت لإله. برج بابل رمز لصراع الإنسان مع الإله، والآخرة عند الرافديين مظلمة للجميع.`}
+]},
+{title:'The Epic of Gilgamesh', ar:'ملحمة جلجامش', blocks:[
+{t:'p', big:1, h:`One of humanity's oldest great stories, written on <b>12 clay tablets</b> that begin and end at the walls of <b>Uruk</b>, the city Gilgamesh built. Here it is in short, tablet by tablet.`},
+{t:'time', items:[
+['Tablet 1','A tyrant and a wild man','Gilgamesh, two-thirds god and one-third man (shaped by the goddess Aruru), is strong but brutal to his people. They pray for help, and Aruru makes Enkidu from clay: a wild man who lives with the gazelles. Shamhat brings him toward the city.'],
+['Tablet 2','Fight and friendship','Enkidu is taught to eat and drink like a civilised man. He blocks Gilgamesh from stealing a bride; they wrestle like bulls, then embrace as brothers.'],
+['Tablets 3–5','The Cedar Forest','To win fame, they travel to the cedar forest guarded by the monster Humbaba. With the sun god Shamash’s winds they defeat him, and Gilgamesh cuts off his head.'],
+['Tablet 6','Ishtar and the Bull of Heaven','Gilgamesh refuses the goddess Ishtar’s love. Furious, she sends the Bull of Heaven; the two friends kill it.'],
+['Tablets 7–8','The death of Enkidu','The gods decide one of them must die: Enkidu. He wastes away; Gilgamesh mourns him bitterly.'],
+['Tablets 9–10','The search for immortality','Terrified of death, Gilgamesh crosses the mountain guarded by scorpions, meets Siduri the innkeeper ("all men must die… cherish the life you have") and the boatman Urshanabi, and crosses the waters of death.'],
+['Tablet 11','The Flood','Uta-napishti (Utnapishtim) tells how the god Ea warned him to build a boat before the Flood; he survived and was made immortal. Gilgamesh fails the test of staying awake a week, finds a plant of youth, but a snake steals it. He returns to Uruk and admires the walls he built.'],
+['Tablet 12','Epilogue','The ghost of Enkidu describes the grim underworld.']]},
+{t:'cards', items:[
+['Themes','Tyrannical kingship, true friendship, grief, the fear of death, the failed quest for immortality and the acceptance of human limits.'],
+['Civilization vs nature','Enkidu becomes "human" through a woman, bread, clothes and the city: a story about what civilization means.'],
+['Why on the slides','Example of "complex religions and urban myths": confident city people see themselves as independent agents, and the gods become more distant.'],
+['Link to the Bible','The Flood story parallels Noah’s, through early contact, not copying.']]},
+{t:'ar', h:`جلجامش ملك أوروك، صديقه أنكيدو. بعد موت أنكيدو يبحث عن الخلود ويفشل، فيتعلّم قبول حدود الإنسان.`}
+]},
+{title:'Society, empires and law', ar:'المجتمع والإمبراطوريات والقانون', blocks:[
+{t:'pyr', items:[['Upper class','kings, nobles, high-ranking priests'],['Middle class','scribes, merchants, traders, skilled artisans'],['Lower class','farmers, builders, manual labourers']]},
+{t:'p', h:`The slide pyramid above is what your professor taught. The study guide adds the legal classes used in Babylonian law: <b>awilum</b> (free elite), <b>mushkenu</b> (commoners) and <b>wardu</b> (slaves, including debt-slaves).`},
+{t:'p', h:`The earliest peoples we can identify are the <b>Sumerians</b>, <b>Semitic peoples</b> (Akkadians) and the <b>Subarians/Hurrians</b> of the north.`},
+{t:'time', items:[
+['about 2900–2334 BCE','Early Dynastic Sumer','Competing city-states: Ur, Uruk, Lagash, Kish, Nippur'],
+['about 2334–2154 BCE','Akkadian Empire','Sargon of Akkad unifies the Sumerian cities: the first multi-ethnic empire'],
+['about 2112–2004 BCE','Ur III','Ur-Nammu: bureaucracy, ziggurats, the Code of Ur-Nammu'],
+['1792–1750 BCE','Hammurabi of Babylon','Unifies southern and central Mesopotamia; his code of 282 laws on a basalt stele; Marduk becomes supreme'],
+['about 911–609 BCE','Neo-Assyrian Empire','Professional army, iron weapons, siege engines, mass deportations; Ashurbanipal’s library at Nineveh'],
+['626–539 BCE','Neo-Babylonian Empire','Nebuchadnezzar II: Ishtar Gate, Hanging Gardens, Babylonian Exile; falls to Cyrus of Persia in 539']]},
+{t:'ex', lab:'Hammurabi’s class-based justice', h:`"An eye for an eye" (lex talionis) applied strictly between equals of the upper class. If a noble injured a commoner or slave, he only paid silver. A wife kept her dowry; a blameless divorced wife got it back. Adultery by a wife could be punished by drowning, while husbands could have concubines: a gendered double standard.`},
+{t:'tip', h:`The empires and Hammurabi details come from the BAHS study guide, not your slides. Use them as extra evidence; the slides’ social pyramid is the core.`},
+{t:'h3', h:'How the world forgot and rediscovered Mesopotamia'},
+{t:'p', h:`For almost 2,000 years before excavations began (about 1840), knowledge came from only three sources: <b>the Bible</b>, <b>Greek and Roman authors</b> (Herodotus saw Babylon; Xenophon marched through; Ctesias and Diodorus spread fables about Ninus, Semiramis and Sardanapalus), and <b>Berosus</b>, a Babylonian priest who wrote the <i>Babyloniaka</i> in Greek (3 books, including the myth of Oannes, half fish and half man, who taught writing, law and farming).`},
+{t:'table', head:['Phase','What happened'], rows:[
+['1. Classic digs (from 1842)','French at Nineveh and Khorsabad, English at Nineveh and Nimrud: Assyrian bull colossi, wall reliefs, Ashurbanipal’s library. From 1877 the French at Telloh rediscovered the Sumerians; then Susa, Nippur, Babylon, Ashur, Uruk, Ur.'],
+['2. The provinces (from 1925)','Nuzu (4,000+ tablets), Mari, the Diyala sites, Ugarit, Alalakh; Danish digs in Bahrain linked Mesopotamia with the Indus; Ebla (Italy, from 1967) gave thousands of 24th-century BCE tablets.'],
+['3. Prehistory','Tracing the steps from hunter-gatherer to farmer to city-dweller (Americans, Iraq, Japan, the USSR).'],
+['4. Surveys','Mapping whole regions of settlements and ancient canals from surface finds and aerial photos.']]},
+{t:'tip', h:`Link this to Unit 2: these 19th-century British and French digs are the "imperial archaeology" that painted Assyria as despotic and barbaric to justify colonial control.`}
+]}
+],
+cards:[
+['Mesopotamia','Greek "between rivers": Tigris and Euphrates; mostly Iraq.'],
+['Why irrigation?','Southern rainfall was too low; farming needed canals.'],
+['Clay','The raw material of Mesopotamia: bricks, pottery, tablets.'],
+['Tell','A mound of mud-brick settlement debris; the typical Mesopotamian ruin.'],
+['Jarmo','Village east of Kirkuk from about 6750 BCE; first certain pottery.'],
+['Eridu','First city "to descend from the heavens"; its temple was the prototype of the ziggurat.'],
+['Uruk (Erech)','Explosive city growth; first written tablets; Gilgamesh’s city.'],
+['Cuneiform','"Wedge-shaped" writing; Sumerians, end of 4th millennium BCE; first for accounts.'],
+['Thomas Hyde, 1700','Coined the word "cuneiform".'],
+['Assyriology','Study of cuneiform, named after tablets from Ashurbanipal’s library at Nineveh.'],
+['Sexagesimal system','Base 60: 60 seconds, 60 minutes, 360 degrees.'],
+['Oldest law code evidence','Ebla, about 2400 BCE; best known: Code of Hammurabi.'],
+['Cylinder seal','Carved stone rolled on clay to mark property or validate documents (south).'],
+['Ziggurat','Stepped temple tower, the dwelling of a city’s god.'],
+['Enlil / Enki','Enlil: king of Sumerian gods. Enki: wisdom, crafts, Eridu.'],
+['Tower of Babel: 3 aims','Reach heaven · make a name · prevent dispersion.'],
+['Gilgamesh','King of Uruk, two-thirds god; seeks immortality after Enkidu dies, and fails.'],
+['Uta-napishti','Survived the Flood, granted immortality; tells Gilgamesh the story.'],
+['Mesopotamian afterlife','Dark, dusty, hungry, the same for good and bad.']
+],
+quiz:[
+{q:'"Mesopotamia" comes from a Greek word meaning…', o:['between rivers','land of clay','first city','black land'], a:0, why:'Between the Tigris and Euphrates.'},
+{q:'Why did farming in southern Mesopotamia depend on irrigation?', o:['Rainfall was too low','The rivers never flooded','Stone was everywhere','Kings banned rain-farming'], a:0, why:'Low rainfall; canals brought water.'},
+{q:'Which raw material epitomises Mesopotamian civilization?', o:['Clay','Marble','Iron','Papyrus'], a:0, why:'Mud brick, pottery, tablets.'},
+{q:'What were the first cuneiform texts mainly?', o:['Lists and ledgers of goods (accounting)','Love poems','Law codes','Prayers to Marduk'], a:0, why:'Pictographic ledgers from Uruk.'},
+{q:'Who coined the term "cuneiform" in 1700?', o:['Thomas Hyde','Henry Rawlinson','Grotefend','Herodotus'], a:0, why:'An Englishman, Thomas Hyde.'},
+{q:'The sexagesimal system is…', o:['base 60, used for time and angles','base 10','a calendar of 365 days','a type of irrigation'], a:0, why:'60 minutes, 360 degrees.'},
+{q:'The oldest extant evidence for a law code comes from…', o:['Ebla, about 2400 BCE','Athens, 621 BCE','Babylon, 539 BCE','Rome, 450 BCE'], a:0, why:'Tablets from Ebla; Hammurabi is the best known.'},
+{q:'Which city was celebrated as the first to descend from the heavens?', o:['Eridu','Babylon','Nineveh','Ur'], a:0, why:'Eridu, also seat of Enki.'},
+{q:'Which is one of the three aims behind the Tower of Babel?', o:['To prevent dispersion','To store grain','To honour Hammurabi','To mark the Nile flood'], a:0, why:'Reach heaven, make a name, prevent dispersion.'},
+{q:'In the Epic of Gilgamesh, who steals the plant of youth?', o:['A snake','Ishtar','Humbaba','Enkidu'], a:0, why:'Gilgamesh loses it while bathing.'},
+{q:'Uta-napishti was granted immortality because he…', o:['survived the Flood','killed Humbaba','built Uruk’s walls','married Ishtar'], a:0, why:'Ea warned him to build a boat.'},
+{q:'How did Mesopotamians picture the afterlife?', o:['Dark and dusty for everyone, good or bad','A green paradise for the good','Rebirth on earth','Nothing after death'], a:0, why:'Contrast with Egypt’s paradise.'},
+{q:'Cylinder seals were used to…', o:['mark property and make documents legally binding','grind grain','measure the Nile','count stars'], a:0, why:'Rolled on wet clay.'},
+{q:'Which was NOT one of Mesopotamia’s original sources of knowledge before 1840?', o:['Egyptian papyri','The Bible','Greek and Roman authors','Berosus'], a:0, why:'The three sources: Bible, classical authors, Berosus.'},
+{q:'Uruk’s beveled-rim bowls may show…', o:['the state handing out food rations','a cult of the moon','the first coins','Greek influence'], a:0, why:'Standard bowls; sign sila = "litre".'},
+{q:'Which goddess was linked to love, fertility and war?', o:['Inanna (Ishtar)','Ereshkigal','Nisaba','Ninkasi'], a:0, why:'Inanna, later known as Ishtar.'}
+],
+order:{title:'From village to empire.', items:['Shanidar: prepottery huts (10th–9th millennium BCE)','Jarmo village (about 6750 BCE)','Ubaid temple at Eridu','Birth of the city: Uruk','Cuneiform tablets at Uruk','Sargon’s Akkadian Empire','Hammurabi’s Babylon','Nebuchadnezzar’s Babylon']},
+match:{title:'Match the god to the role.', pairs:[['Anu','Sky'],['Enlil','Air; king of the gods'],['Enki','Wisdom, crafts, Eridu'],['Utu-Shamash','Sun'],['Nanna','Moon'],['Ereshkigal','Underworld'],['Nisaba','Writing and accounts'],['Marduk','Babylonian king of the gods']]}
+});
