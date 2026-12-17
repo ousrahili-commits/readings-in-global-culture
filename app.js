@@ -54,7 +54,7 @@ function blk(b){
     case 'pyr': { const n=b.items.length; return `<div class="pyr">${b.items.map((r,i)=>`<div style="width:${30+70*i/Math.max(1,n-1)}%;background:${shade(i,n)}"><b>${r[0]}</b>${r[1]?`<span>${r[1]}</span>`:''}</div>`).join('')}</div>`; }
     case 'vs': return `<div class="vs"><div class="a"><h4>${b.a[0]}</h4>${b.a[1]}</div><div class="mid">${b.mid||'vs'}</div><div class="b"><h4>${b.b[0]}</h4>${b.b[1]}</div></div>`;
     case 'cards': return `<div class="cards">${b.items.map(c=>`<div><h4>${c[0]}${c[2]?` <span class="ar">${c[2]}</span>`:''}</h4><p>${c[1]}</p></div>`).join('')}</div>`;
-    case 'table': return `<div class="scroll"><table class="stack"><thead><tr>${b.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map(c=>`<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+    case 'table': return `<div class="scroll"><table class="stack"><thead><tr>${b.head.map(h=>`<th>${h}</th>`).join('')}</tr></thead><tbody>${b.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${b.head[i]||''}">${c}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     case 'think': return `<div class="think"><div class="q">${b.q}</div><div class="a"><div><div>${b.a}</div></div></div><button class="btn plain" data-reveal>Show the answer</button></div>`;
     case 'essay': return essay(b);
     case 'html': return b.h;
@@ -99,7 +99,7 @@ function home(){
     <div style="padding-bottom:clamp(20px,4vw,48px)">
       <h1>Readings in Global Culture</h1>
       <span class="ar">كل الوحدة، مشروحة خطوة بخطوة</span>
-      <p>The whole S3 module, explained like a story: culture, Eurocentrism, the first farmers, Mesopotamia, Egypt, Greece, China, the Islamic Golden Age and al-Andalus, gender and myths, and the road from the Enlightenment to postmodernity. Read a unit, then prove it with flashcards, quizzes and games.</p>
+      <p>The whole S3 module, explained like a story: culture, Eurocentrism, the first farmers, Mesopotamia, Egypt, Greece, Rome, China, the Islamic Golden Age and al-Andalus, gender and myths, and the road from the Enlightenment to postmodernity. Read a unit, then prove it with flashcards, quizzes and games.</p>
       <div class="row">${last?`<a class="btn main" href="#${last.id}">Continue Unit ${last.n}: ${last.short}</a><a class="btn ghost" href="#exam">Exam room</a>`:`<a class="btn main" href="#${U[0]?.id}">Start Unit 1</a><a class="btn ghost" href="#exam">Go to the Exam room</a>`}</div>
     </div>
     <div>${hero}</div></div></section>
@@ -162,7 +162,7 @@ function cards(u, el){
     const c = u.cards[order[k]], known = p.known.includes(order[k]);
     el.innerHTML = `<div class="fc-stage"><div class="fc" id="fc" tabindex="0" role="button" aria-label="Flip card"><div class="f">${c[0]}<small>tap to flip</small></div><div class="b">${c[1]}</div></div></div>
     <div class="fc-count">Card ${k+1} of ${order.length} · ${p.known.length} known${known?' · you know this one':''}</div>
-    <div class="fc-ctl"><button class="btn plain" data-a="prev">←</button><button class="btn plain" data-a="again">Again</button><button class="btn lap" data-a="know">I know it</button><button class="btn plain" data-a="next">→</button><button class="btn plain" data-a="shuf">Shuffle</button></div>`;
+    <div class="fc-ctl"><button class="btn plain" data-a="prev" aria-label="Previous card">←</button><button class="btn plain" data-a="again">Again</button><button class="btn lap" data-a="know">I know it</button><button class="btn plain" data-a="next" aria-label="Next card">→</button></div><div class="fc-ctl2"><button class="linkbtn" data-a="shuf">Shuffle the deck</button></div>`;
     const fc = el.querySelector('#fc'); const flip = () => fc.classList.toggle('flip');
     fc.onclick = flip; fc.onkeydown = e => { if(e.key===' '||e.key==='Enter'){e.preventDefault();flip();} };
     const act = a => {
@@ -343,6 +343,8 @@ document.addEventListener('click', e => {
     else { b.dataset.sure = '1'; b.textContent = 'Tap again to erase all progress'; setTimeout(()=>{ if(b.isConnected){ delete b.dataset.sure; b.textContent = 'Reset my progress'; } }, 4000); }
   }
 });
+const setTop = () => document.documentElement.style.setProperty('--toph', $('.top').offsetHeight + 'px');
+addEventListener('resize', setTop); setTop();
 addEventListener('hashchange', route);
 route(); paintRank();
 }

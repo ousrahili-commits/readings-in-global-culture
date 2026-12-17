@@ -1,5 +1,5 @@
 UNITS.push({
-id:'china', n:7, title:'Early China', short:'China', ar:'الصين القديمة',
+id:'china', n:8, title:'Early China', short:'China', ar:'الصين القديمة',
 blurb:'Isolation and two great rivers, the dynasties from Shang to Han, family and ancestors, characters, Confucianism and the Silk Road.',
 hook:`For thousands of years China did not know Europe existed, and it believed it was the centre of the world. Cut off by mountains, deserts and ocean, it built a civilization around the family, harmony and the wisdom of Confucius. The 2025 make-up essay asked exactly why it turned out so distinctive.`,
 exam:['Make-up 2025 essay: distinctive Chinese civilization'],
@@ -164,7 +164,7 @@ match:{title:'Match the Confucian term.', pairs:[['Junzi','Gentleman or sage'],[
 });
 
 UNITS.push({
-id:'islam', n:8, title:'The Islamic Golden Age', short:'Islamic civilization', ar:'العصر الذهبي الإسلامي',
+id:'islam', n:9, title:'The Islamic Golden Age', short:'Islamic civilization', ar:'العصر الذهبي الإسلامي',
 blurb:'How Muslims preserved, advanced and passed on knowledge: Baghdad, the House of Wisdom, algebra, hospitals, Ibn Rushd, and al-Andalus from 711 to 1492.',
 hook:`When Europe had lost most Greek science, scholars in Baghdad were translating Aristotle, inventing algebra and running free hospitals. This unit shows Islamic civilization as the bridge of world knowledge, and it answers the make-up essay on the "incredible Islamic legacy" in Spain and Portugal.`,
 exam:['Make-up 2025 essay: the Islamic legacy in Iberia','Greece essay: preservation'],

@@ -24,7 +24,7 @@ sections:[
 ['Sex vs gender','Biological and fixed vs social and variable; Louis XIV or the Wodaabe.'],
 ['Modern vs postmodern culture','Progress, coherence, universality vs diversity, fragments, Lyotard’s "incredulity toward meta-narratives". <a href="#modern-7">Model paragraph</a>'],
 ['Characteristics of modern culture','Pluralism, globalization, digitalisation, individualism, fluidity, with one example each.']]},
-{t:'p', h:`For a possible essay on the Enlightenment’s legacy, see the <a href="#modern-7">plan in Unit 10</a>. For Islamic Spain, the Iberia plan now uses the coursepack’s Fletcher reading: <a href="#islam-10">open it</a>.`},
+{t:'p', h:`For a possible essay on the Enlightenment’s legacy, see the <a href="#modern-7">plan in Unit 11</a>. For Islamic Spain, the Iberia plan now uses the coursepack’s Fletcher reading: <a href="#islam-10">open it</a>. For a Greece vs Rome comparison, see the <a href="#rome-6">essay plan in Unit 7</a>; for norms in Greek and Roman culture, the <a href="#culture-9">norms table in Unit 1</a>.`},
 {t:'h3', h:'Part II candidates (essay)'},
 {t:'essay', meta:'Likely essay', q:`Compare Egypt and Mesopotamia: how far did geography shape their beliefs?`, parts:[['Plan',`Thesis: geography shaped them deeply, though not alone. ¶1 shared base: river valleys, irrigation, surplus, writing by priests, polytheism. ¶2 Egypt: regular Nile, natural barriers → one long-lasting state, Ma’at, cycles of rebirth, green paradise. ¶3 Mesopotamia: violent floods, open land → unstable empires, fatalism, arbitrary gods, dark afterlife, divination. ¶4 limits: politics and contact also mattered (Hyksos, trade). Conclusion.`]]},
 {t:'essay', meta:'Likely essay', q:`How did Athens move from aristocracy to democracy?`, parts:[['Plan',`Causes: economic crisis and debt, aristocratic infighting, hoplite farmers demanding a voice, writing and coinage, harsh Draconian law. Steps: Draco (621) → Solon (594: debts cancelled, 4 wealth classes, Council of 400, Heliaia) → tyrants as a bridge (Pisistratus) → Cleisthenes (508: demes, trittyes, 10 tribes, Council of 500, lot, ostracism) → Marathon (490) gives confidence. Limits: women, slaves and metics excluded.`]]},
@@ -99,16 +99,27 @@ sections:[
 ['1050–221 BCE','Zhou dynasty',''],
 ['about 800 BCE','Greek alphabet','From the Phoenicians'],
 ['776 BCE','First Olympic Games',''],
+['753 BCE','Legendary founding of Rome','Romulus and Remus'],
 ['750–480 BCE','Archaic Greece','Polis, colonies, hoplites'],
 ['about 621 BCE','Draco’s law code',''],
 ['about 600 BCE','Coins; first Greek law codes',''],
 ['594 BCE','Solon’s reforms',''],
 ['551–479 BCE','Confucius',''],
+['509 BCE','Roman Republic begins',''],
 ['508/507 BCE','Cleisthenes’ reforms',''],
 ['490 BCE','Battle of Marathon',''],
+['480 BCE','Battle of Salamis','Greeks defeat Xerxes'],
 ['475–221 BCE','Warring States','China'],
+['451–450 BCE','Rome’s Twelve Tables',''],
+['431–404 BCE','Peloponnesian War','Athens vs Sparta'],
+['336–323 BCE','Alexander the Great','Then the Hellenistic Age (323–31 BCE)'],
+['264–146 BCE','Punic Wars','Rome vs Carthage'],
 ['221 BCE','Qin unifies China','Qin Shi Huang'],
 ['206 BCE–220 CE','Han dynasty',''],
+['44 BCE','Julius Caesar assassinated',''],
+['27 BCE','Augustus, first Roman emperor','Pax Romana'],
+['313 CE','Edict of Milan','Christianity legal in Rome'],
+['476 CE','Fall of the Western Roman Empire',''],
 ['711 CE','Tariq bin Ziyad lands at Gibraltar','Start of al-Andalus'],
 ['750 CE','Muslim empire from Spain to Central Asia',''],
 ['756–1031 CE','Umayyads of Cordoba',''],
@@ -130,8 +141,8 @@ sections:[
 ['1984 CE','Lyotard’s The Postmodern Condition','']]}
 ]},
 {title:'What this site could not cover', ar:'ما لم يُغطَّ', blocks:[
-{t:'p', h:`<b>Now covered:</b> the two Drive files that would not open earlier. "Chap 2 Prehistoric Age.ppt" is in Unit 3 (definitions, Cro-Magnons, the wheel and sail, the traditional economy, the Paleolithic vs Neolithic chart). "archive (13).zip" held one new reading, "From Enlightenment to Postmodern", now in Unit 8 (Islamic Spain) and the new Unit 10; its other five files were the readings already used.`},
-{t:'warn', lab:'Still missing: check these yourself', h:`<ul><li><b>Points 3 and 9</b> of the slide list of civilization features: they are not in the photos, the Chapter 2 slides or the coursepack. Most likely surplus and trade; ask a classmate with the full slides.</li><li><b>Rome</b> appears only in the BAHS study guide, a different university’s course; your past exams never asked about it, so it is covered only where it touches gender.</li><li><b>High vs low culture</b>: only the postmodern section of the coursepack mentions it, so Unit 1 adds the definitions from standard sociology.</li><li>The coursepack lists <b>YouTube videos</b> for the Islamic Spain, modern and postmodern sections; this site cannot show them.</li></ul>`}
+{t:'p', h:`<b>Now covered:</b> the two Drive files that would not open earlier. "Chap 2 Prehistoric Age.ppt" is in Unit 3 (definitions, Cro-Magnons, the wheel and sail, the traditional economy, the Paleolithic vs Neolithic chart). "archive (13).zip" held one new reading, "From Enlightenment to Postmodern", now in Unit 9 (Islamic Spain) and the new Unit 11; its other five files were the readings already used.`},
+{t:'warn', lab:'Still missing: check these yourself', h:`<ul><li><b>Points 3 and 9</b> of the slide list of civilization features: they are not in the photos, the Chapter 2 slides or the coursepack. Most likely surplus and trade; ask a classmate with the full slides.</li><li><b>Rome</b> is not in your professors’ slides: Unit 7 builds it from the study guide (Units 5.3–5.4) and standard history. The same goes for the Classical Age and Greek culture sections of Unit 6 (Persian Wars to Alexander; gods, games, theatre, art and science).</li><li><b>High vs low culture</b>: only the postmodern section of the coursepack mentions it, so Unit 1 adds the definitions from standard sociology.</li><li>The coursepack lists <b>YouTube videos</b> for the Islamic Spain, modern and postmodern sections; this site cannot show them.</li></ul>`}
 ]}
 ],
 glossary:[

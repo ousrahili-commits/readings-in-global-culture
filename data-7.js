@@ -1,5 +1,5 @@
 UNITS.push({
-id:'gender', n:9, title:'Gender & Myths', short:'Gender & myths', ar:'النوع الاجتماعي والأساطير',
+id:'gender', n:10, title:'Gender & Myths', short:'Gender & myths', ar:'النوع الاجتماعي والأساطير',
 blurb:'Sex vs gender, norms, patriarchy and stereotypes, then the myths that carried gender norms: Prometheus, Pandora, Zeus, Eve, Isis, Nüwa, and women in Greece and Rome.',
 hook:`A boy and a girl are born. At birth the only difference is their sex. Then society hands them different roles, clothes, rights and stories. This unit gives you the concepts to analyse that, and the myths (Greek, Biblical, Egyptian, Chinese) your professors used to show gender norms at work.`,
 exam:['Likely Part I concept','Myths and norms essay'],
@@ -89,7 +89,7 @@ sections:[
 {title:'Chinese creation myths: Pangu and Nüwa', ar:'أساطير الخلق الصينية', blocks:[
 {t:'vs', a:['Pangu: the physical world',`<p>The universe was a dark egg of chaos. The giant Pangu cracked it: light parts rose as sky, heavy parts sank as earth. He stood between them, growing for <b>18,000 years</b>, then died, and his body became nature: breath → wind and clouds, voice → thunder, eyes → sun and moon, bones and flesh → mountains, rocks, soil.</p>`], b:['Nüwa: humanity',`<p>The goddess Nüwa (human upper body, serpent or dragon tail) felt the world was lonely. By the Yellow River she shaped people from <b>yellow clay</b>. To go faster she flicked mud from a vine: each drop became a person. <b>Hand-made figures became nobles; flung drops became commoners.</b></p>`]},
 {t:'p', h:`Later the water god <b>Gonggong</b> and the fire god <b>Zhurong</b> fought, breaking a pillar of the sky: floods and fires followed. Nüwa melted <b>stones of five colours</b> to patch the sky and used the <b>legs of a giant sea turtle</b> as new pillars, restoring balance.`},
-{t:'cards', items:[['Dual creation','Unlike myths with one creator, Chinese tradition separates the cosmos (Pangu) from humans (Nüwa).'],['Myth explains society','Nobles vs commoners "made" differently: a myth that justifies social classes (link to the Chinese hierarchy, Unit 7).'],['A heroic goddess','Nüwa is a creator-mother and a problem-solver who repairs a disaster caused by warring male gods.']]}
+{t:'cards', items:[['Dual creation','Unlike myths with one creator, Chinese tradition separates the cosmos (Pangu) from humans (Nüwa).'],['Myth explains society','Nobles vs commoners "made" differently: a myth that justifies social classes (link to the Chinese hierarchy, Unit 8).'],['A heroic goddess','Nüwa is a creator-mother and a problem-solver who repairs a disaster caused by warring male gods.']]}
 ]},
 {title:'Women in Greece and Rome', ar:'المرأة في اليونان وروما', blocks:[
 {t:'p', h:`In Greco-Roman antiquity, gender was defined by civic status, legal authority and active versus passive social roles, not by modern ideas of personal identity.`},

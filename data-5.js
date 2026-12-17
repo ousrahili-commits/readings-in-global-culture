@@ -1,7 +1,7 @@
 UNITS.push({
 id:'greece', n:6, title:'Ancient Greece', short:'Greece', ar:'اليونان القديمة',
-blurb:'Mountains and sea, Minoans and Mycenaeans, the Dark Age, the alphabet, hoplites, the road to democracy, and Socrates, Plato and Aristotle.',
-hook:`Greece gave us democracy, philosophy and the Olympics, and it is also the civilization people wrongly call "the cradle of all civilization". This unit teaches you everything Greek, and shows exactly how much Greece borrowed from the East.`,
+blurb:'Mountains and sea, Minoans and Mycenaeans, the Dark Age, the alphabet, the road to democracy, the Persian Wars, Athens vs Sparta, Alexander, Socrates, Plato and Aristotle, and Greek gods, games, theatre, art and science.',
+hook:`Greece gave us democracy, philosophy, theatre and the Olympics, and it is also the civilization people wrongly call "the cradle of all civilization". This unit teaches you everything Greek, and shows exactly how much Greece borrowed from the East.`,
 exam:['Greece essay','Democracy & philosophy'],
 sections:[
 {title:'Land, sea and the Greek mind', ar:'الأرض والبحر والعقلية اليونانية', blocks:[
@@ -93,6 +93,32 @@ sections:[
 {t:'ex', lab:'Marathon legend', h:`After the victory, a runner named Philippides ran about 26 miles to Athens with the news and died on the spot. Our marathon race commemorates him.`},
 {t:'ar', h:`دراكون: قوانين قاسية. صولون: ألغى الديون وقسّم الناس حسب الثروة. كليستنيس: أبو الديمقراطية، 10 قبائل ومجلس 500 بالقرعة. والنساء والعبيد والأجانب مستبعدون.`}
 ]},
+{title:'The Classical Age (480–323 BCE): Persia, Athens vs Sparta, Alexander', ar:'العصر الكلاسيكي', blocks:[
+{t:'p', big:1, h:`Your lecture stops at Marathon (490 BCE). The story continues in the study guide: Greece beats the Persian Empire, Athens has its golden age, then Athens and Sparta destroy each other, and a Macedonian king, Alexander, carries Greek culture from Egypt to India.`},
+{t:'time', items:[
+['490 BCE','Marathon','Athens defeats the Persian king Darius'],
+['480 BCE','Thermopylae and Salamis','Persia invades again under Xerxes; the Athenian navy wins at Salamis'],
+['479 BCE','Plataea','The Persians are driven out of Greece for good'],
+['478 BCE','Delian League','An alliance of city-states led by Athens; its treasury pays for the Athenian fleet'],
+['about 461–429 BCE','Pericles leads Athens','The "golden age": the Parthenon, theatre, philosophy'],
+['431–404 BCE','Peloponnesian War','Athens vs Sparta; Sparta wins and both are weakened'],
+['338 BCE','Philip II of Macedon','Takes control of the Greek city-states'],
+['336–323 BCE','Alexander the Great','Conquers Persia, Egypt and north-west India'],
+['323–31 BCE','The Hellenistic Age','Greek culture spreads across a huge, mixed world']]},
+{t:'h3', h:'Athens vs Sparta: two ways to be Greek'},
+{t:'table', head:['','Athens','Sparta'], rows:[
+['Government','<b>Direct democracy</b> for adult male citizens: Assembly (Ekklesia), Council of 500, popular juries','<b>Militarized oligarchy</b>: two hereditary kings, a council of elders (Gerousia), five elected ephors'],
+['Main value','Debate, trade, art, philosophy','Military endurance and survival of the state'],
+['Education','Reading, music, rhetoric, athletics for citizen boys','The <b>agoge</b>: state military training for boys from age 7'],
+['Economy','Sea trade, silver mines, the navy','Farming by a huge population of serfs, the <b>helots</b>, kept down by force'],
+['Women','Legal minors under a male guardian (kyrios), mostly kept at home','Physical training, managed estates, owned about 40% of the land, but no vote']]},
+{t:'tip', h:`Both cities were Greek, yet they built opposite cultures from the same language and gods. That is a perfect example for Unit 1: <b>culture is learned</b>, not inherited.`},
+{t:'h3', h:'Why the Classical Age ended'},
+{t:'steps', items:[['Rivalry','Athens turns the Delian League into its own empire; Sparta fears it'],['War','the Peloponnesian War (431–404 BCE) exhausts every polis'],['Weakness','no city is strong enough to lead Greece'],['Macedon','Philip II and then Alexander take over'],['Hellenistic Age','Greek kingdoms rule Egypt and western Asia after Alexander dies in 323 BCE']]},
+{t:'def', term:'Hellenistic Age', ar:'العصر الهلنستي', h:`323–31 BCE: the period after Alexander's death, when Greek kings ruled Egypt and western Asia and Greek culture mixed with Egyptian, Persian and Indian cultures. Its capital of learning was Alexandria in Egypt. It ended when Rome took Egypt in 31–30 BCE.`},
+{t:'think', q:`"Hellenistic" culture was a mix of Greek, Egyptian, Persian and Indian elements. What does that tell you about the claim that Greece was the pure, single "cradle" of Western civilization?`, a:`Greek culture itself kept mixing with older civilizations: it took the alphabet from the Phoenicians, art from the East (the Orientalizing period) and, after Alexander, ideas from Egypt, Persia and India. A culture that is a mixture cannot be a pure starting point. Use this in the Unit 2 essay.`},
+{t:'ar', h:`انتصر الإغريق على الفرس (ماراثون 490، سلاميس 480). ثم عصر بريكليس الذهبي في أثينا، ثم حرب البيلوبونيز بين أثينا وإسبرطة (431–404). بعدها جاء الإسكندر الأكبر، ثم العصر الهلنستي (323–31 ق.م).`}
+]},
 {title:'Socrates, Plato and Aristotle', ar:'سقراط وأفلاطون وأرسطو', blocks:[
 {t:'h3', h:'Socrates'},
 {t:'cards', items:[
@@ -114,6 +140,46 @@ sections:[
 {t:'cards', items:[['Ethos','Persuading through the speaker’s credibility.'],['Pathos','Persuading through emotion.'],['Logos','Persuading through evidence and logic.'],['Catharsis','"Cleansing": tragedy purges the audience’s pity and fear (Poetics).']]},
 {t:'mem', h:`Modes of persuasion: <b>E</b>thos = <b>E</b>xpert (credibility), <b>P</b>athos = <b>P</b>assion (emotion), <b>L</b>ogos = <b>L</b>ogic (evidence).`},
 {t:'ar', h:`سقراط: السؤال المستمر و"أعرف أني لا أعرف". أفلاطون: العقل فوق الحواس، عالم المُثُل، الكهف، الملك الفيلسوف. أرسطو: العلل الأربع، القياس المنطقي، الإقناع، والتطهير.`}
+]},
+{title:'Greek culture: gods, games, theatre, art and science', ar:'الثقافة اليونانية', blocks:[
+{t:'p', big:1, h:`What did it feel like to live Greek culture? You would pray to gods who behaved like humans, travel to Olympia for the games, watch tragedies at a festival for Dionysus, and walk past marble temples. Here is each piece.`},
+{t:'h3', h:'Religion: gods who look and act like people'},
+{t:'p', h:`The Greeks believed in many gods (<b>polytheism</b>) who lived on Mount Olympus. The gods were <b>anthropomorphic</b>: human in shape and in feelings. They loved, got jealous, cheated and took revenge, as Zeus does with Prometheus and Pandora (Unit 10). People honoured them with sacrifices, prayers, temples and festivals, and asked their advice at oracles such as <b>Delphi</b>.`},
+{t:'cards', items:[
+['Zeus','King of the gods; sky and thunder.'],
+['Hera','Queen of the gods; marriage and women.'],
+['Poseidon','The sea and earthquakes.'],
+['Athena','Wisdom and war strategy; protector of Athens (the Parthenon is her temple).'],
+['Apollo','Light, music, prophecy (the oracle of Delphi).'],
+['Aphrodite','Love and beauty.'],
+['Dionysus','Wine and theatre.'],
+['Hephaestus','Fire and the forge; he made Pandora.']]},
+{t:'h3', h:'The Olympic Games'},
+{t:'p', h:`Held at <b>Olympia every four years</b> in honour of Zeus, from <b>776 BCE</b> to 393 CE. A sacred truce let athletes travel safely even between cities at war. Only free Greek men could compete, which is why the Games also show who counted as "Hellene". They are a perfect example of the Greek value of <b>agon</b>, competition.`},
+{t:'h3', h:'Literature, theatre and history'},
+{t:'cards', items:[
+['Homer','The Iliad (the Trojan War) and the Odyssey (Odysseus’s journey home), the founding epics.'],
+['Tragedy','Aeschylus, Sophocles (Oedipus the King), Euripides. Serious plays about fate and suffering; Aristotle’s catharsis.'],
+['Comedy','Aristophanes mocked politicians and philosophers, even Socrates.'],
+['Theatre and Dionysus','Plays were performed in open-air theatres at festivals for Dionysus; all actors were men wearing masks.'],
+['Herodotus','"Father of history": wrote about the Persian Wars and the peoples he visited, including Egypt.'],
+['Thucydides','Critical history of the Peloponnesian War, based on evidence rather than myth.']]},
+{t:'h3', h:'Art and architecture'},
+{t:'list', items:[`Marble temples built in three <b>orders</b> (styles of column): <b>Doric</b> (plain, sturdy), <b>Ionic</b> (scroll-shaped tops), <b>Corinthian</b> (leaves on top).`,`The most famous temple: the <b>Parthenon</b> on the Acropolis of Athens, built for Athena under Pericles.`,`Sculpture showed the <b>ideal human body</b> in perfect proportion (Phidias, Polykleitos); in the Hellenistic Age it turned to strong movement and emotion.`]},
+{t:'mem', h:`Column orders from simplest to fanciest: <b>D-I-C</b> = <b>D</b>oric (plain), <b>I</b>onic (scrolls), <b>C</b>orinthian (leaves).`},
+{t:'h3', h:'Science and later philosophy'},
+{t:'cards', items:[
+['Pre-Socratics','The first philosophers: looked for natural explanations of the cosmos instead of myths.'],
+['Pythagoras','Mathematics: the theorem on right-angled triangles.'],
+['Hippocrates','"Father of medicine": illness has natural causes; the Hippocratic Oath.'],
+['Euclid','Geometry (Elements), in Hellenistic Alexandria.'],
+['Archimedes','Physics and engineering: levers, buoyancy.'],
+['Eratosthenes','Calculated the circumference of the Earth.'],
+['Stoicism and Epicureanism','Hellenistic schools: accept what you cannot control / seek calm pleasure and freedom from fear.']]},
+{t:'h3', h:'The legacy, and how to write about it'},
+{t:'p', h:`Democracy, philosophy, theatre, history, geometry and the classical column all come from Greece, and Rome copied much of it (Unit 7). But be careful: saying Greece is "the cradle of civilization" is Eurocentric. Greece borrowed from Phoenicia, Egypt and Mesopotamia, and much of its science reached medieval Europe through Arabic translations (Unit 9).`},
+{t:'tip', h:`For the Unit 2 essay "Greece is the cradle of civilization", use this section for the "what Greece really gave" paragraph, then the alphabet, the Orientalizing period and the House of Wisdom for the "but it borrowed" paragraph. <a href="#lenses-7">Open the essay plan</a>.`},
+{t:'ar', h:`الإغريق عبدوا آلهة كثيرة تشبه البشر (زيوس، أثينا…). أقاموا الألعاب الأولمبية منذ 776 ق.م، وابتكروا المسرح (التراجيديا والكوميديا) والتاريخ (هيرودوت)، والأعمدة الدورية والأيونية والكورنثية، والعلوم (فيثاغورس، أبقراط، إقليدس).`}
 ]}
 ],
 cards:[
@@ -139,7 +205,22 @@ cards:[
 ['Cleisthenes','508/507 BCE: father of democracy; demes, 10 tribes, Council of 500, lot.'],
 ['Plato’s soul','Reason (rulers), spirit (warriors), appetite (producers).'],
 ['Aristotle’s four causes','Material, formal, efficient, final.'],
-['Ethos / pathos / logos','Credibility / emotion / evidence.']
+['Ethos / pathos / logos','Credibility / emotion / evidence.'],
+['Salamis, 480 BCE','Athenian naval victory over the Persian king Xerxes.'],
+['Delian League','478 BCE alliance led by Athens; paid for its fleet.'],
+['Pericles','Led Athens about 461–429 BCE; the golden age and the Parthenon.'],
+['Peloponnesian War','431–404 BCE: Athens vs Sparta; Sparta wins.'],
+['Agoge','Spartan state military training for boys from age 7.'],
+['Helots','The serfs who farmed for Sparta.'],
+['Alexander the Great','336–323 BCE; conquered Persia, Egypt, north-west India.'],
+['Hellenistic Age','323–31 BCE: Greek culture mixed with Egypt, Persia, India.'],
+['Anthropomorphic gods','Gods with human shape and human feelings.'],
+['Olympic Games','Every 4 years at Olympia for Zeus, 776 BCE–393 CE.'],
+['Homer','The Iliad and the Odyssey.'],
+['Tragedy / comedy','Aeschylus, Sophocles, Euripides / Aristophanes.'],
+['Herodotus','"Father of history"; the Persian Wars.'],
+['Doric, Ionic, Corinthian','The three Greek column orders.'],
+['Hippocrates','"Father of medicine"; illness has natural causes.']
 ],
 quiz:[
 {q:'About how much of mainland Greece is mountainous?', o:['80%','30%','50%','97%'], a:0, why:'Hence isolated valleys and many poleis.'},
@@ -158,8 +239,19 @@ quiz:[
 {q:'In Plato’s ideal city, warriors correspond to which part of the soul?', o:['Spirit','Reason','Appetite','Logos'], a:0, why:'Reason = rulers, spirit = auxiliaries, appetite = producers.'},
 {q:'In Aristotle’s four causes, the sculptor of a statue is the…', o:['efficient cause','material cause','formal cause','final cause'], a:0, why:'The maker.'},
 {q:'"Pathos" persuades through…', o:['emotion','credibility','evidence','fear of law'], a:0, why:'Ethos = credibility, logos = evidence.'},
-{q:'Who was excluded from Athenian citizenship?', o:['Women, slaves and metics','Hoplites','Farmers','Aristocrats'], a:0, why:'Only free adult men of Athenian parents.'}
+{q:'Who was excluded from Athenian citizenship?', o:['Women, slaves and metics','Hoplites','Farmers','Aristocrats'], a:0, why:'Only free adult men of Athenian parents.'},
+{q:'Which naval battle in 480 BCE saved Greece from the Persians?', o:['Salamis','Marathon','Thermopylae','Plataea'], a:0, why:'Thermopylae was the land battle the Greeks lost the same year.'},
+{q:'The Peloponnesian War (431–404 BCE) was fought between…', o:['Athens and Sparta','Greece and Persia','Athens and Rome','Sparta and Egypt'], a:0, why:'Sparta won; both were weakened.'},
+{q:'Sparta was governed as…', o:['a militarized oligarchy with two kings','a direct democracy','an empire ruled by a pharaoh','a republic with two consuls'], a:0, why:'Kings, Gerousia and five ephors.'},
+{q:'Spartan boys entered the agoge at age…', o:['7','16','12','3'], a:0, why:'State military training.'},
+{q:'The Hellenistic Age began with…', o:['the death of Alexander the Great (323 BCE)','the first Olympics','the Battle of Marathon','Solon\u2019s reforms'], a:0, why:'It lasted to 31 BCE.'},
+{q:'Greek gods are called "anthropomorphic" because they…', o:['had human shape and feelings','were animals','had no form','were Roman'], a:0, why:'They loved, raged and took revenge like people.'},
+{q:'In whose honour were the Olympic Games held?', o:['Zeus','Athena','Dionysus','Apollo'], a:0, why:'At Olympia, every four years.'},
+{q:'Greek theatre grew out of festivals for…', o:['Dionysus','Zeus','Hera','Poseidon'], a:0, why:'The god of wine and theatre.'},
+{q:'Who is called the "father of history"?', o:['Herodotus','Homer','Thucydides','Pericles'], a:0, why:'He wrote about the Persian Wars.'},
+{q:'The Parthenon was a temple to…', o:['Athena','Zeus','Aphrodite','Ares'], a:0, why:'Built under Pericles on the Acropolis.'},
+{q:'Which column order is the plainest?', o:['Doric','Ionic','Corinthian','Tuscan'], a:0, why:'Ionic has scrolls, Corinthian has leaves.'}
 ],
-order:{title:'Greek history in order.', items:['Minoan palaces on Crete','Mycenaean Grave Circle B','Dark Age begins (1100 BCE)','Greek alphabet (about 800 BCE)','First Olympics (776 BCE)','Draco’s code (621 BCE)','Solon’s reforms (594 BCE)','Cleisthenes (508 BCE)','Battle of Marathon (490 BCE)']},
-match:{title:'Match the name to the idea.', pairs:[['Socrates','"I know that I know nothing"'],['Plato','Theory of Forms; philosopher-kings'],['Aristotle','Four causes; syllogism'],['Solon','Ended debts; 4 wealth classes'],['Cleisthenes','Demes, 10 tribes, Council of 500'],['Draco','First, harsh written law code'],['Michael Ventris','Deciphered Linear B']]}
+order:{title:'Greek history in order.', items:['Minoan palaces on Crete','Mycenaean Grave Circle B','Dark Age begins (1100 BCE)','Greek alphabet (about 800 BCE)','First Olympics (776 BCE)','Draco’s code (621 BCE)','Solon’s reforms (594 BCE)','Cleisthenes (508 BCE)','Battle of Marathon (490 BCE)','Battle of Salamis (480 BCE)','Peloponnesian War begins (431 BCE)','Alexander the Great dies (323 BCE)']},
+match:{title:'Match the name to the idea.', pairs:[['Socrates','"I know that I know nothing"'],['Plato','Theory of Forms; philosopher-kings'],['Aristotle','Four causes; syllogism'],['Solon','Ended debts; 4 wealth classes'],['Cleisthenes','Demes, 10 tribes, Council of 500'],['Draco','First, harsh written law code'],['Michael Ventris','Deciphered Linear B'],['Herodotus','Father of history'],['Hippocrates','Father of medicine']]}
 });

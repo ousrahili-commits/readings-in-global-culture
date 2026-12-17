@@ -1,5 +1,5 @@
 UNITS.push({
-id:'modern', n:10, title:'From the Enlightenment to Postmodernity', short:'Enlightenment to postmodern', ar:'من التنوير إلى ما بعد الحداثة',
+id:'modern', n:11, title:'From the Enlightenment to Postmodernity', short:'Enlightenment to postmodern', ar:'من التنوير إلى ما بعد الحداثة',
 blurb:'The Age of Reason and its thinkers, then modern culture and the postmodern "incredulity toward grand narratives". From your coursepack.',
 hook:`After the ancient world, your coursepack jumps to how modern Europe learned to trust reason (the Enlightenment), how modern culture became plural and global, and how postmodernism stopped believing in one big story of progress. It also gives you powerful tools for Unit 2 essays: the Enlightenment's own Eurocentrism, and Lyotard's attack on "grand narratives".`,
 exam:['Coursepack: From Enlightenment to Postmodern','Links to high vs low culture'],
