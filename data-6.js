@@ -3,7 +3,7 @@ id:'china', n:8, title:'Early China', short:'China', ar:'الصين القديم
 blurb:'Isolation and two great rivers, the dynasties from Shang to Han, family and ancestors, characters, Confucianism and the Silk Road.',
 hook:`For thousands of years China did not know Europe existed, and it believed it was the centre of the world. Cut off by mountains, deserts and ocean, it built a civilization around the family, harmony and the wisdom of Confucius. The 2025 make-up essay asked exactly why it turned out so distinctive.`,
 exam:['Make-up 2025 essay: distinctive Chinese civilization'],
-src:[['General Introduction to Early China (13 pages)','pdf'],['Early China notes','pdf'],['China slides: geography, dynasties, social structure, family, Confucianism, the Silk Road, women (29 photos)','slides']],
+src:[['General Introduction to Early China (13 pages)','pdf'],['Early China notes','pdf'],['China slides: geography, dynasties, social structure, family, Confucianism, the Silk Road, women (29 photos)','slides'],['BAHS1914 course book (146 pages, Pondicherry University), Unit IV (China)','drive'],['Study guide: Hundred Schools, Legalism, Tianming','extra']],
 sections:[
 {title:'Introduction: the name and the idea of "Chinese-ness"', ar:'مقدمة', blocks:[
 {t:'list', items:[`The name <b>"China"</b> comes from the Sanskrit <i>Cina</i>, derived from the Qin dynasty (pronounced "Chin"), rendered <i>Cin</i> by the Persians and spread through trade on the <b>Silk Road</b>.`,`Chinese civilization is about <b>5,000 years old</b>. It began in the <b>Huang He (Yellow River)</b> and <b>Yangtze</b> basins, where farmers’ settlements grew into the first towns and "national unions".`,`The rise of Chinese civilization meant organising very different groups around shared beliefs, <b>first by force</b>, then by defining what it meant to be Chinese. This self-consciousness of "Chinese-ness" first appeared in the <b>Eastern Zhou</b> (770–221 BCE), when a "<b>hundred schools</b>" of philosophy debated human nature, proper conduct and the ideal ruler. Later dynasties measured themselves against this period.`]},
@@ -115,9 +115,62 @@ sections:[
 ['Body 3: morality',`Confucius (551–479 BCE) answered civil war with a code of behaviour: the three bonds, the five virtues, junzi, dao, ren, li. Society was a large family; self-perfection → family order → social order → political order. Filial piety and ancestor worship tied the living to the dead. The goal was harmony (a homeostatic society), not individual rights: distinctive compared with the West.`],
 ['Body 4: to what extent? (limits and nuance)',`These factors overlap: Confucian morality reinforced the political hierarchy, and isolation protected continuity. But China was not static: it was diverse inside, Daoism challenged Confucian family values, and the Silk Road connected it to the world. Its hierarchy also had costs: merchants despised, women confined to the private sphere.`],
 ['Conclusion',`Geography gave China its isolation and confidence, politics its unity and bureaucracy, and morality its family-centred harmony. Together they made a civilization unlike Greece or Mesopotamia, and proof that civilization had many centres.`]]}
+]},
+{title:'China in the course book: dynasties, daily life, Taoism and Buddhism', ar:'الصين في كتاب المقرر', blocks:[
+{t:'p', big:1, h:`The BAHS course book (Unit IV) adds a dynasty before the Shang, the oracle bones in detail, the First Emperor\u2019s terror, and China\u2019s three teachings: Confucianism, Taoism and Buddhism.`},
+{t:'list', items:[`The <b>Hwang Ho</b> (Yellow River) and the <b>Yangtze</b> made the land fertile, but the Yellow River\u2019s floods earned it the name <b>"the sorrow of China"</b>.`,`Isolation: the Pacific to the east, the Tibetan plateau to the west, the Tien Shan and Altai mountains and the Mongolian plateau to the north, the Himalayas and the forests of Burma to the south. So China grew in its own way and was rarely invaded.`,`Legends name rulers from 3000 BCE; according to legend an early emperor and empress taught farming, writing, bronze-working and silk-making.`]},
+{t:'time', items:[
+['about 2150–1750 BCE','Xia (Hsia) dynasty','Founded by <b>Yu</b>, the "engineer king" who saved his people from floods; about 400 years of peace, early writing (traditional dating)'],
+['Shang dynasty','Bronze, writing, oracle bones','Capital Anyang; city-states near the Yellow River; glazed pottery, silk, bronze; chief god <b>Shang Ti</b>'],
+['Zhou (Chou) dynasty','The longest dynasty','The "Martial King" <b>Wu Wang</b> from the Wei River takes Anyang; kings become "Sons of Heaven" ruling by the Mandate of Heaven'],
+['Qin (Chin) dynasty','The First Emperor','<b>Shi Huangdi</b> ends feudalism, divides China into 36 provinces, dies in 210 BCE'],
+['206 BCE–220 CE','Han dynasty','"The Golden Age"; greatest ruler <b>Wudi</b> (140–87 BCE); then the Sui and the Tang (to 907 CE)']]},
+{t:'warn', h:`The course book\u2019s dates vary: Shang "1750–1122" and also "1583–1027" BCE; Zhou "1122–256" BCE; and it says the Qin unified China "around 256 BCE". Your lecture: Shang <b>1600–1050</b>, Zhou <b>1050–221</b>, Qin unification <b>221 BCE</b> (256 BCE is when the last Zhou king lost power). Write the lecture dates; the Xia dynasty is traditional and partly legendary.`},
+{t:'h3', h:'The Shang up close'},
+{t:'list', items:[`<b>Writing:</b> pictograms, then ideograms for ideas like wisdom or unity; over <b>3,000 characters</b>, drawn with a brush on bone, bamboo, bronze, pottery, wood, jade and silk. On narrow bamboo strips tied in rolls, so characters ran in <b>vertical columns</b>.`,`<b>Ancestors as go-betweens:</b> gods sent floods, droughts and locusts; people asked their ancestors to intercede. The king, as chief priest, sacrificed to them daily; bad luck meant an angry ancestor.`,`<b>Oracle bones:</b> a priest scratched a question on an ox\u2019s shoulder bone, carved notches, touched it with a hot bronze rod and read the cracks. Thousands were found near Anyang: one king asked if 5,000 soldiers would beat the enemy, another if his ancestors caused his toothache.`,`<b>Daily life:</b> peasants paid part of every harvest, served as foot soldiers and builders, and lived in small houses dug partly into the ground to stay warm in winter and cool in summer; extended families under the oldest male; noblemen often had several wives, the first wife and her sons ranking highest; peasant women farmed and made silk.`,`<b>Achievements:</b> bronze daggers, spears and armour; the yoke, harness and spoked wheel made the two-horse war chariot; <b>kaolin</b> (fine white clay), the potter\u2019s wheel and glazes founded Chinese ceramics; jade, ivory and silk work; a <b>decimal system</b>; a calendar of 12 months and 365¼ days.`]},
+{t:'h3', h:'The Zhou: feudalism and money'},
+{t:'list', items:[`A <b>decentralised</b> government: a chief minister and officials at the centre, but powerful nobles governed large regions in exchange for <b>loyalty, military service and tribute</b>, a feudal system. After about 250 years the nobles broke away; from 771 to 256 BCE hundreds of feudal states fought.`,`War weakened the warrior nobles, and a new class of <b>government officials</b>, trained by tutors, became the ruling class; soldiers ranked low; educated men wrote the books later called the classics.`,`Growth: fertiliser, iron tools, irrigation and the <b>ox-drawn plough</b>; roads and canals; <b>metal coins</b> and a money economy, which widened the gap between rich and poor (merchants hoarded grain for famines; peasants who could not repay loans lost their land).`]},
+{t:'h3', h:'Shi Huangdi, the First Emperor'},
+{t:'list', items:[`Ended feudalism, made <b>36 provinces</b>, ruled by explicit laws, built roads, bridges and canals, and joined walls into the <b>Great Wall</b> against the Huns (the book: 1,500 miles long, 22 feet high, 20 feet thick, with watchtowers).`,`Called the works of Confucius "feudal" and <b>destroyed them</b>, sparing only books on medicine and technical subjects; reformed the script; imposed one law code, standard weights and measures, and a <b>state monopoly on salt and iron</b>.`,`Claimed to be divine, moved in disguise and through tunnels in his palace so no one knew where he was: people feared his invisible presence and worshipped him out of fear.`]},
+{t:'h3', h:'The Han Golden Age'},
+{t:'list', items:[`<b>Wudi</b> pushed back the "Tartars" to the Caspian, built a strong central government, and chose officials by <b>competitive examinations</b> and merit; he controlled trade (the book calls it "socialism") and made taxes uniform.`,`The <b>Silk Road</b> joined China to the Roman Empire: silk and iron out; glass, amber and precious stones in. Buddhism arrived from India.`,`An <b>Imperial University</b> (124 BCE) trained civil servants in the Confucian classics; paper, the brush and ink spread education; music, dance, painting and sculpture flourished.`]},
+{t:'h3', h:'Society, economy and food'},
+{t:'cards', items:[
+['Four classes','Farmers, craftsmen, traders, and the literary class (mandarins and scholars), who were most respected. Slaves lived miserably and were sometimes buried with their masters.','الطبقات'],
+['Family and women','Land was divided equally among sons; three generations lived in one house around a courtyard open to the sky. Women had no special privileges and lived under male control; girls\u2019 feet were bound because small feet were thought lucky.','الأسرة والمرأة'],
+['Crafts','Silk and embroidery, gold and silver, iron and bronze utensils, famous pottery; glass, paper, ink, printing, gunpowder and the compass. Workers in each craft formed <b>guilds</b>.','الحرف'],
+['Farming','Wheat, rice, millet, soybeans and <b>tea</b>, the chief crop; canals, manure and crop rotation; a spring festival for a good harvest.','الزراعة'],
+['Trade','With India, Persia, Syria and Rome: silk, salt, iron, rhubarb, spices, jade, lacquer and fruit out; precious stones, amber, coral and glass in. Banking and money-lending.','التجارة'],
+['Food','The rich ate pork, chicken, duck, goose and dog, and soups of shark\u2019s fin, bird\u2019s nest and bear\u2019s paw; millet and rice wine. The poor ate dumplings, pancakes, noodles, rice and fish.','الطعام'],
+['Silk secret','China stopped the smuggling of silkworm eggs and mulberry seeds and kept silk-making secret for about 3,000 years.','سر الحرير'],
+['Music','An 8,000-year-old flute has been found; China first sorted instruments into 8 materials: silk, bamboo, hide, gourd, clay, metal, stone and wood.','الموسيقى']]},
+{t:'h3', h:'Three teachings: Confucius, Laozi, Buddha'},
+{t:'p', h:`<b>Confucius (Kong Fuzi, 551–479 BCE)</b>, from the state of Lu (modern Shandong): his father died when he was three; he grew up poor, opened a school at 22, taught by <b>dialogue</b> (questions), accepted poor but able students, and wanted education for all. Rulers should lead by personal example; the world is one big family with the emperor as father. His <b>golden rule</b>: "What you do not like when done to yourself, do not do to others." The book lists five classics: the <b>Book of Rites, Book of Changes, Book of Odes, Spring and Autumn Annals and Book of History</b>. In 195 BCE the Han founder Liu Bang offered a sacrifice at his tomb.`},
+{t:'vs', a:['Confucianism',`<p>Order through duty, rites, education and good government; the five relationships; learning is essential.</p>`], b:['Taoism (Laozi)',`<p><b>Laozi</b> (traditionally 604–517 BCE), perhaps named Li, an archive keeper. The <b>Tao</b>, "the way of nature", is known by contemplation, not study. The <b>Tao Te Ching</b>: live simply in harmony with nature; greed and desire cause unhappiness; <b>non-attachment</b>; the best government leaves people free. He mocked gods yet was later worshipped as one.</p>`]},
+{t:'p', h:`<b>Buddhism</b> entered under the Han and became a major religion about 400 years later; by the 5th century it was the faith of up to nine-tenths of the people in some areas. The Indian monks <b>Kasyapa Matanga and Dharmaratna</b> brought texts and relics; Chinese pilgrims went to India: <b>Faxian</b> (left in 399 CE, away 15 years), <b>Xuanzang</b>, and <b>Yijing</b>, who made a Sanskrit-Chinese dictionary.`},
+{t:'cards', items:[
+['New ideas','Asceticism, celibate monks and nuns, the sanctity of animal life, pity for suffering, rebirth of the soul, and saviours. Nirvana and karma impressed the Chinese less; many believed fate was fixed.','أفكار جديدة'],
+['Schools','<b>Chan</b> (meditation; Zen in Japan), <b>Pure Land</b> (calling on Buddhas of the western paradise), <b>Tiantai</b> (scripture study), <b>True Word</b> (rituals, including ancestor rites).','المدارس'],
+['Opposition','Critics attacked rich monasteries, nuns who bore no children and monks who escaped military service; in 842–845 CE monks and nuns were killed and temples destroyed. Buddhism declined but survived in China, unlike in India.','المعارضة']]},
+{t:'h3', h:'Extra points from your study guide'},
+{t:'cards', items:[
+['Dates in the guide','Xia about 2070–1600 BCE (semi-legendary, linked to Yu the Great and the <b>Erlitou</b> culture); Shang about 1600–1046 BCE, the first proven dynasty, centred at Anyang; Zhou 1046–256 BCE, split into Western and Eastern Zhou (the Spring and Autumn and Warring States periods).','التواريخ'],
+['Tianming','The Chinese name of the <b>Mandate of Heaven</b>: Heaven gives the right to rule for virtue and takes it back from corrupt rulers.','تيانمينغ'],
+['Confucianism','Confucius, <b>Mencius</b> and <b>Xunzi</b>: <b>li</b> (ritual propriety), <b>ren</b> (humaneness), <b>xiao</b> (filial piety), the <b>junzi</b> (gentleman), and the five relationships.','الكونفوشيوسية'],
+['Daoism','Laozi and <b>Zhuangzi</b>: harmony with the Dao, simplicity, spontaneity and <b>wu wei</b>, "effortless non-interference".','الطاوية'],
+['Legalism','<b>Han Feizi</b> and <b>Lord Shang</b>: human nature is selfish, so rule by strict, impartial laws (<b>fa</b>), harsh punishments, big rewards and absolute state power for farming and war; the philosophy of the Qin.','القانونية']]},
+{t:'ar', h:`أسرة شيا ومؤسسها يو. عظام العرافة عند شانغ. الإقطاع والنقود عند تشو. شي هوانغ دي: 36 إقليمًا، سور الصين، إحراق كتب كونفوشيوس. هان: الامتحانات وطريق الحرير وجامعة إمبراطورية. لاوتسي والطاوية: الانسجام مع الطبيعة وعدم التعلّق. البوذية جاءت من الهند.`}
 ]}
 ],
 cards:[
+['Xia dynasty','Semi-legendary first dynasty of Yu, the flood-control "engineer king".'],
+['Oracle bones','Ox bones heated until they cracked, to ask ancestors questions.'],
+['Laozi','Founder of Daoism; the Tao Te Ching; harmony with nature, non-attachment.'],
+['Wu wei','Daoist "effortless non-interference".'],
+['Legalism','Han Feizi and Lord Shang: harsh laws for selfish human nature; the Qin philosophy.'],
+['Shi Huangdi\u2019s policies','36 provinces, one law code, standard weights, salt and iron monopoly, burned books.'],
+['Faxian','Chinese pilgrim who left for India in 399 CE.'],
+['Chan Buddhism','Meditation school; Zen in Japan.'],
 ['Name "China"','From Sanskrit Cina, from the Qin dynasty; spread via the Silk Road.'],
 ['Sino-centrism','China seeing itself as the centre of the world, unique and superior.'],
 ['Isolation','Himalayas (SW), deserts (N), Pacific (E), forests (S).'],
@@ -142,6 +195,12 @@ cards:[
 ['Silk Road','6,500 km network of land and sea routes; caravans and middlemen.']
 ],
 quiz:[
+{q:'Who was the "engineer king" said to found the Xia dynasty?', o:['Yu','Wu Wang','Shi Huangdi','Liu Bang'], a:0, why:'He tamed the floods.'},
+{q:'How did Shang priests read oracle bones?', o:['By heating them and reading the cracks','By counting them','By burning incense','By reading the stars'], a:0, why:'Questions scratched on an ox\u2019s shoulder bone.'},
+{q:'Which philosophy held that people are selfish and need harsh laws?', o:['Legalism','Daoism','Confucianism','Buddhism'], a:0, why:'Han Feizi and Lord Shang.'},
+{q:'The Tao Te Ching is the book of…', o:['Laozi','Confucius','Mencius','Buddha'], a:0, why:'Daoism: harmony with nature.'},
+{q:'Chan Buddhism is known in Japan as…', o:['Zen','Pure Land','Tiantai','Shinto'], a:0, why:'It stresses meditation.'},
+{q:'What did Shi Huangdi do to the works of Confucius?', o:['He destroyed them','He made them the exam syllabus','He translated them','He hid them in tombs'], a:0, why:'Only medicine and technical books were spared.'},
 {q:'The name "China" comes from…', o:['the Qin dynasty, via Sanskrit Cina','the Yellow River','Confucius','the Great Wall'], a:0, why:'Qin, pronounced "Chin".'},
 {q:'"Sino-centrism" means China…', o:['saw itself as the centre of the world','was centred on the Yangtze','had no capital','copied India'], a:0, why:'A Chinese form of ethnocentrism.'},
 {q:'Why was the Yellow River called "the Great Sorrow"?', o:['Its low banks flooded and destroyed homes year after year','It was too salty','It dried up every summer','It marked the border with enemies'], a:0, why:'Low banks, devastating floods.'},
@@ -169,7 +228,7 @@ id:'islam', n:9, title:'The Islamic Golden Age', short:'Islamic civilization', a
 blurb:'How Muslims preserved, advanced and passed on knowledge: Baghdad, the House of Wisdom, algebra, hospitals, Ibn Rushd, and al-Andalus from 711 to 1492.',
 hook:`When Europe had lost most Greek science, scholars in Baghdad were translating Aristotle, inventing algebra and running free hospitals. This unit shows Islamic civilization as the bridge of world knowledge, and it answers the make-up essay on the "incredible Islamic legacy" in Spain and Portugal.`,
 exam:['Make-up 2025 essay: the Islamic legacy in Iberia','Greece essay: preservation'],
-src:[['Contributions of Muslims to World Civilization, chapter 10','pdf'],['Contributions of Muslims notes','pdf'],['Your notes: theology vs culture, three factors, philosophy, medicine, agriculture, literature, music (2 photos)','notes'],['Coursepack: Islamic Culture in Spain','drive']],
+src:[['Contributions of Muslims to World Civilization, chapter 10','pdf'],['Contributions of Muslims notes','pdf'],['Your notes: theology vs culture, three factors, philosophy, medicine, agriculture, literature, music (2 photos)','notes'],['Coursepack: Islamic Culture in Spain','drive'],['Students\u2019 presentations: House of Wisdom, multicultural Golden Age, al-Andalus speech, achievements, early psychology, Mohamed Abid (6 files)','drive']],
 sections:[
 {title:'Which "Islam" are we studying?', ar:'أي إسلام ندرس؟', blocks:[
 {t:'vs', a:['Islam as a theology',`<p>The religion itself, based on its texts: the <b>Quran</b> and the <b>Sunnah</b>.</p>`], b:['Cultural and historical Islam',`<p>The <b>practices</b> and the <b>civilization</b> built by Muslim societies, and the history of Muslim <b>power</b>. This is what the course studies.</p>`]},
@@ -253,6 +312,7 @@ sections:[
 {t:'p', big:1, h:`For more than three centuries in medieval Spain, <b>Muslims, Jews and Christians lived together</b> and prospered in a multicultural civilization, contributing to poetry, art, architecture, music, dining etiquette, science, agriculture, medicine, engineering, navigation, textiles and hydraulic technology. The coursepack even says it "brought a degree of civilisation to Europe that matched the heights of the Roman Empire and the Italian Renaissance".`},
 {t:'time', items:[
 ['711','The conquest begins','The governor of North Africa, Musa ibn Nusair, sends the young general Tariq bin Ziyad with 7,000 troops. They defeat the Visigoths; King Roderick is killed'],
+['732','Al-Andalus','The Islamic Empire unites most of the peninsula, a land already rich in Christian Roman, Visigothic and Jewish cultures, and calls it al-Andalus: a sometimes turbulent melting pot of <b>Amazigh (Berbers)</b>, Arab and native Muslims, Christians and Jews'],
 ['by 720','Most of Spain and Portugal under Muslim ("Moorish") control','Conquered in about seven years, with little opposition'],
 ['732','The peninsula united as "Al-Andalus"',''],
 ['756–1031','The Andalusian Umayyad dynasty','Abd al-Rahman founds the Emirate of Cordoba and unites the rival Muslim groups: stability'],
@@ -294,6 +354,38 @@ sections:[
 {t:'tip', h:`A balanced essay wins: praise al-Andalus as a meeting place of three faiths and the bridge of knowledge, <b>and</b> note that tolerance had conditions (jizya, restrictions) and that "golden age" can be an idealised label. That is exactly the critical thinking Units 1–2 teach.`},
 {t:'ar', h:`التعايش كان حقيقيًا لكن بشروط (الجزية، عدم التبشير). المستعربون مثال على المثاقفة. والسقوط سببه الانقسام الداخلي وضغط الممالك المسيحية.`}
 ]},
+{title:'What your classmates presented (Students\u2019 presentations folder)', ar:'عروض الطلبة', blocks:[
+{t:'p', big:1, h:`Your professor added the students\u2019 presentations to the Drive. They add names and facts the other files don\u2019t have, so here is everything in them, topic by topic.`},
+{t:'h3', h:'1. A multicultural Golden Age'},
+{t:'p', h:`"No civilization reaches its peak in a vacuum." In Abbasid Baghdad, <b>Muslims, Christians, Jews, Persians and Sabians</b> worked side by side, debating and translating. When the Abbasids replaced the Umayyads (750 CE), they moved the capital from <b>Damascus to Baghdad</b>.`},
+{t:'table', head:['Caliph','Role in the House of Wisdom'], rows:[['<b>al-Mansur</b>','Founded Baghdad in 762, hired the first translators and started a royal library'],['<b>Harun al-Rashid</b>','Turned the palace library into a public institute with departments, as paper arrived (about 794)'],['<b>al-Ma\u2019mun</b>','The peak: expanded the House of Wisdom, sought Greek manuscripts from Byzantium (even in peace treaties) and made Arabic the language of science; a translation movement of about 150 years']]},
+{t:'cards', items:[
+['Hunayn ibn Ishaq (808–873)','A <b>Christian</b> physician: translated the whole medical works of Galen and Hippocrates, plus Plato and Aristotle; wrote Ten Treatises on the Eye.','حنين بن إسحاق'],
+['Thabit ibn Qurra (826–901)','A <b>Sabian</b> scholar from Harran: mathematics and astronomy, extended Euclid\u2019s geometry, accurate astronomical tables.','ثابت بن قرة'],
+['Al-Khwarizmi (780–850)','The Compendious Book on Calculation by Completion and Balancing (<i>al-jabr</i> gives "algebra"); his name, Latinised, gives "<b>algorithm</b>".','الخوارزمي'],
+['The Banu Musa brothers','Engineering.','بنو موسى'],
+['Al-Kindi (801–873)','"The Philosopher of the Arabs": the first major Arab philosopher, linking Aristotle\u2019s logic with Islamic theology.','الكندي'],
+['Al-Farabi (872–950)','"<b>The Second Teacher</b>" (after Aristotle): political philosophy, combining classical thought with Islamic ideas of government.','الفارابي']]},
+{t:'p', h:`Translators worked "like careful detectives": hunting damaged manuscripts, comparing copies to fill gaps, and checking every word against the Greek, while European monks had little parchment and few Greek readers.`},
+{t:'h3', h:'2. The model spreads, then Baghdad falls'},
+{t:'list', items:[`<b>Cairo</b>: the Fatimid caliph al-Aziz Billah\u2019s great library. <b>Cordoba</b>: Caliph <b>al-Hakam II</b> sent book buyers across the Middle East; about 500,000 volumes, with the library of Madinat al-Zahra.`,`The House of Wisdom peaked about <b>830</b>; Europe\u2019s oldest university, <b>Bologna</b>, dates from <b>1088</b>. European scholars went to <b>Toledo, Cordoba and Sicily</b> to translate Arabic science into Latin.`,`"Muslim scholars were in fact the teachers of Europe in every branch of knowledge" (the French historian <b>Sédillot</b>); Gustave Le Bon: Western universities relied on Arabic works for over 500 years.`,`In <b>1258</b> the Mongols under <b>Hulagu Khan</b> sacked Baghdad and destroyed the House of Wisdom; so many books were thrown in the Tigris that, it is said, the river ran black with ink.`]},
+{t:'h3', h:'3. Architecture and medicine'},
+{t:'cards', items:[
+['Architecture','<b>Domes</b> cover big spaces without many pillars; <b>horseshoe arches</b>; <b>arabesques</b> built from mathematics; <b>courtyards</b> for shade, water and cooling. It influenced Spanish churches and Gothic design.','العمارة'],
+['Cities','Baghdad (762) a perfect circle with four gates; Cordoba with paved, lamp-lit streets, public baths and running water; mosque and market at the centre of every city.','المدن'],
+['Al-Razi','An enormous medical encyclopedia, Europe\u2019s reference for about 600 years: gynaecology, obstetrics, surgery.','الرازي'],
+['Ibn Sina','From Bukhara; 200+ works; the five-volume Canon (physiology, hygiene, pathology, therapeutics) and the Book of Healing (Kitab al-Shifa\u2019); Europe\u2019s medical textbook from the 12th to the 17th century.','ابن سينا'],
+['Ibn Zuhr (Avenzoar)','Physician of al-Andalus: bronchotomy (opening the windpipe), dislocations, fractures, skin diseases.','ابن زهر'],
+['Al-Zahrawi (Abulcasis)','The great surgeon of Cordoba; illustrated about <b>200 surgical instruments</b>.','الزهراوي'],
+['Bimaristan','Hospitals, permanent and mobile, free and open to all.','البيمارستان'],
+['Mathematics','Algebra, the numerals (which reached Europe through Fibonacci\u2019s Book of Calculation) and zero; <b>al-Battani</b> and <b>Abu al-Wafa</b> advanced trigonometry for the stars, time and the direction of Mecca.','الرياضيات']]},
+{t:'h3', h:'4. Early ideas about the mind'},
+{t:'list', items:[`<b>Al-Ghazali</b>: a person has several dimensions, the spirit, the intellect, the self (desires) and the heart (the spiritual centre); he warned against uncontrolled <b>anger</b> and linked happiness to good character and closeness to God, not wealth.`,`Mind and body affect each other (fear speeds the heart; sadness kills appetite), drawing on Aristotle, Plato and Galen.`,`Mental faculties: <b>sensation, perception, imagination, memory, intellect</b>; Ibn Sina wrote on the soul and its faculties.`,`<b>Abu Zayd al-Balkhi</b>, Sustenance of the Body and Soul: fear, sadness and excessive worry (close to what we call anxiety), and practical ways to reduce distress. Al-Razi wrote The Spiritual Medicine.`,`Careful: these are not modern psychology, which began much later (Wundt\u2019s laboratory, Leipzig, 1879), but they belong to its long history.`]},
+{t:'h3', h:'5. Al-Andalus speech'},
+{t:'p', h:`Al-Andalus (Spain and Portugal) from 711; Cordoba under <b>Abd al-Rahman III</b>; al-Zahrawi and Ibn Rushd (philosopher and physician); the Great Mosque of Cordoba and the <b>Alhambra</b> of Granada; Muslims, Christians and Jews contributed, "although their experiences and social conditions varied"; political division let the northern Christian kingdoms advance until the Catholic Monarchs <b>Ferdinand and Isabella</b> took Granada in 1492. "Knowledge has no borders."`},
+{t:'tip', h:`Use these names to make an Islam or Iberia essay stand out: a Christian (Hunayn) and a Sabian (Thabit) at the House of Wisdom prove the multicultural point; 830 vs 1088 (Bologna) and the 1258 sack are strong dates.`},
+{t:'ar', h:`عروض الطلبة: حنين بن إسحاق (مسيحي) وثابت بن قرة (صابئي) والفارابي "المعلم الثاني". المنصور وهارون الرشيد والمأمون وبيت الحكمة. سقوط بغداد بيد هولاكو 1258. ابن زهر والزهراوي والبيمارستان. البلخي والغزالي وأفكار مبكرة عن النفس.`}
+]},
 {title:'Essay: the Islamic legacy in Iberia', ar:'مقال: الإرث الإسلامي في إيبيريا', blocks:[
 {t:'essay', meta:'Make-up 2025, Part II, question 2 (16 points)', q:`"Any attempt to understand the history and culture of the Iberian Peninsula [present-day Spain and Portugal] must take account of that ‘incredible Islamic legacy’." Discuss.`, parts:[
 ['Introduction and thesis',`Name the source: the historian Richard Fletcher, <i>Islamic Spain</i>. From 711, when Tariq bin Ziyad crossed at Gibraltar, to the fall of Granada in 1492, Muslims ruled much of the peninsula as al-Andalus. <b>Thesis:</b> "Fletcher is right: for almost eight centuries al-Andalus shaped Iberia’s cities, knowledge, arts and daily life and made it Europe’s bridge to ancient and Eastern learning, even if its famous tolerance had limits."`],
@@ -306,6 +398,12 @@ sections:[
 ]}
 ],
 cards:[
+['Hunayn ibn Ishaq','Christian physician who translated Galen and Hippocrates into Arabic.'],
+['Thabit ibn Qurra','Sabian mathematician and astronomer at the House of Wisdom.'],
+['Al-Farabi','"The Second Teacher" after Aristotle.'],
+['1258','The Mongols under Hulagu sack Baghdad.'],
+['Al-Zahrawi','Surgeon of Cordoba; about 200 instruments illustrated.'],
+['Al-Balkhi','Wrote on fear, sadness and worry: early ideas about mental health.'],
 ['Islamic civilization (7th–13th c.)','A blend of Arabs, Persians, Turks and others, from Spain to Central Asia by 750 CE.'],
 ['3 factors of flourishing','Benefiting from other civilizations (paper/books) · trade (goods and faith) · cultural centres.'],
 ['Round City','Baghdad, built by al-Mansur (762): double walls, four gates, palace and mosque at the centre.'],
@@ -336,6 +434,10 @@ cards:[
 ['Toledo, 1085','The first big Islamic centre to fall to the Christians.']
 ],
 quiz:[
+{q:'Hunayn ibn Ishaq, translator of Galen, was…', o:['a Christian physician','a Persian king','a Sufi poet','a Mongol general'], a:0, why:'Proof that the Golden Age was multicultural.'},
+{q:'Who was called "the Second Teacher"?', o:['Al-Farabi','Al-Kindi','Ibn Sina','Ibn Rushd'], a:0, why:'Second after Aristotle.'},
+{q:'Baghdad and the House of Wisdom were destroyed in…', o:['1258 by the Mongols','1492 by the Spanish','830 by the Abbasids','1085 by the Christians'], a:0, why:'Under Hulagu Khan.'},
+{q:'Al-Zahrawi of Cordoba is famous for…', o:['surgery and about 200 illustrated instruments','algebra','the Canon of Medicine','the astrolabe'], a:0, why:'The great surgeon of al-Andalus.'},
 {q:'Who founded the House of Wisdom, and when?', o:['Caliph al-Ma’mun, 830','Al-Mansur, 762','Abd al-Rahman, 822','Saladin, 1187'], a:0, why:'To translate Greek, Persian and Indian texts.'},
 {q:'Which city was called the "Round City"?', o:['Baghdad','Cordoba','Cairo','Damascus'], a:0, why:'Built by al-Mansur with double walls and four gates.'},
 {q:'Where did Jews, Christians and Muslims study together, with a 400,000-volume library?', o:['Cordoba','Baghdad','Mecca','Samarkand'], a:0, why:'Umayyad Spain.'},
