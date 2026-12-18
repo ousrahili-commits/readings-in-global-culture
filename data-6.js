@@ -7,6 +7,7 @@ src:[['General Introduction to Early China (13 pages)','pdf'],['Early China note
 sections:[
 {title:'Introduction: the name and the idea of "Chinese-ness"', ar:'مقدمة', blocks:[
 {t:'list', items:[`The name <b>"China"</b> comes from the Sanskrit <i>Cina</i>, derived from the Qin dynasty (pronounced "Chin"), rendered <i>Cin</i> by the Persians and spread through trade on the <b>Silk Road</b>.`,`Chinese civilization is about <b>5,000 years old</b>. It began in the <b>Huang He (Yellow River)</b> and <b>Yangtze</b> basins, where farmers’ settlements grew into the first towns and "national unions".`,`The rise of Chinese civilization meant organising very different groups around shared beliefs, <b>first by force</b>, then by defining what it meant to be Chinese. This self-consciousness of "Chinese-ness" first appeared in the <b>Eastern Zhou</b> (770–221 BCE), when a "<b>hundred schools</b>" of philosophy debated human nature, proper conduct and the ideal ruler. Later dynasties measured themselves against this period.`]},
+{t:'ar', h:`اسم <b>China</b> جاء من سلالة <b>Qin</b> (تُنطق «تشين»)، فقال الفرس «چين»، ومنها العربية «الصين» والسنسكريتية <i>Cina</i>، وانتشر الاسم عبر طريق الحرير.`},
 {t:'p', h:`<b>Eno's big picture:</b> philosophy (answers to life's questions that do not rely mainly on religion) took off in three cultures at roughly the same time, about <b>500 BCE</b>: <b>Greece, China and India</b>. Another point against "Greece first".`},
 {t:'ar', h:`اسم الصين من سلالة تشين. الحضارة عمرها حوالي 5000 سنة، والفلسفة ظهرت في الصين واليونان والهند في نفس الوقت تقريبًا (500 ق.م).`}
 ]},
@@ -78,6 +79,7 @@ sections:[
 ['Complex ideograph','Pictures combined to suggest an idea','好 good = woman + child · 明 bright = sun + moon'],
 ['Logographic (sound + meaning)','One part for meaning, one for sound','時 shi "season" = 日 sun (meaning) + 寺 si (sound)']]},
 {t:'think', q:`Why would the character for "bright" combine the sun and the moon?`, a:`Because it is an ideograph: the two brightest things in the sky together suggest the abstract idea "bright", rather than meaning "sun and moon".`},
+{t:'ar', h:`<b>Monosyllabic</b> = أحادية المقطع: كل كلمة مقطع صوتي واحد. <b>Uninflected</b> = غير مُعرَبة/بلا تصريف: لا زمن ولا جمع ولا مذكر ومؤنث، عكس العربية التي تغيّر شكل الكلمة (كتب، يكتب، كُتُب). لذلك يعتمد المعنى على ترتيب الكلمات. <b>Pictograph</b> = رسم للشيء نفسه (日 = شمس). <b>Ideograph</b> = علامة لفكرة مجردة (好 «جيد» = امرأة + طفل). <b>Logographic</b> = جزء للمعنى وجزء للصوت.`},
 {t:'ar', h:`الصينية لغة أحادية المقطع بلا تصريف، وتُكتب برموز لا بأبجدية: رموز تصويرية (شمس، شجرة) ورموز فكرية (جيد = امرأة + طفل).`}
 ]},
 {title:'Confucianism', ar:'الكونفوشيوسية', blocks:[
@@ -247,6 +249,11 @@ sections:[
 ['Cairo','Founded by the Fatimid dynasty; home of a great university and the Hall of Wisdom.']]},
 {t:'p', h:`Exchange went everywhere: new foods reached Europe (<b>sugar, rice, oranges</b>), Arabic and Persian words entered European languages (<b>mattress, sofa, pajamas</b>), and in the 12th century Greek and Arabic texts were translated into <b>Latin</b>.`},
 {t:'table', head:['English word','Comes from'], rows:[['Sugar','Arabic <i>al-sukkar</i> (السكر)'],['Rice','Arabic <i>al-ruzz</i> (الرز)'],['Orange','Arabic <i>naranj</i> (نارنج)'],['Mattress, sofa','Arabic'],['Pajamas, tambourine','Persian'],['1, 2, 3…','The "Arabic numerals", brought to Europe by Muslims']]},
+{t:'ar', h:`شرح الكلمات: <b>Sugar</b> من «السُّكَّر». <b>Rice</b> تشبه «الرُّز» (وبالإسبانية <i>arroz</i>). <b>Orange</b> من «نارَنج» (أصلها فارسي ودخلت أوروبا عبر العربية). <b>Mattress</b> من «مَطْرَح»، أي المكان الذي يُطرح عليه الشيء: الفراش. <b>Sofa</b> من «صُفَّة»، أي المقعد أو المصطبة. <b>Pajamas</b> من الفارسية «پاي‌جامه»، أي لباس الرِّجْل. والأرقام 1، 2، 3 سمّاها الأوروبيون «أرقامًا عربية» لأن المسلمين نقلوها من الهند.`},
+{t:'h3', h:'Arabic inside Spanish and Portuguese'},
+{t:'table', head:['Spanish / Portuguese','Arabic','Meaning'], rows:[['aceite / azeite','الزيت (az-zayt)','oil'],['azúcar / açúcar','السكر (as-sukkar)','sugar'],['arroz','الرز (ar-ruzz)','rice'],['alcalde','القاضي (al-qāḍī)','judge → today "mayor"'],['almohada','المخدة (al-mikhadda)','pillow'],['ojalá / oxalá','لو شاء الله (law shā\u2019 Allāh)','"I hope so"'],['Guadalquivir','الوادي الكبير (al-wādī al-kabīr)','"the great river" in Seville']]},
+{t:'mem', h:`Spot the <b>al-</b> at the start (al-calde, al-mohada, a-zúcar): it is the Arabic article <b>ال</b> ("the"), glued onto the word. Spanish has thousands of words like this.`},
+{t:'ar', h:`لاحظ «ال» التعريف في بداية الكلمات الإسبانية: <i>alcalde</i> = القاضي، <i>almohada</i> = المخدة. هذا دليل لغوي على أثر الأندلس. (هذه الأمثلة الإسبانية من المعرفة العامة، وليست من ملفاتك؛ ملفاتك تقول فقط إن كلمات عربية دخلت الإسبانية والبرتغالية.)`},
 {t:'list', items:[`Only a <b>minority</b> of Muslims came from Arabia: Persians, Egyptians, North Africans, Turks and others all built "Islamic civilization".`,`Gifts crossed borders: the Abbasid caliph <b>Harun al-Rashid</b> (the fifth Abbasid caliph, with a lavish court at Baghdad) sent a jewelled water jug to <b>Charlemagne</b>, emperor of the Holy Roman Empire.`,`An 11th-century Arab historian called Baghdad "a city with no equal in the world". The Great Mosque of <b>Samarra</b> has a famous <b>spiral minaret</b> that the muezzin climbs from the outside.`]},
 {t:'ar', h:`ثلاثة أسباب: الاستفادة من الحضارات الأخرى، التجارة، والمراكز الثقافية مثل بيت الحكمة. وثلاث مدن: بغداد المدوّرة، قرطبة، والقاهرة.`}
 ]},
@@ -281,6 +288,7 @@ sections:[
 ['Water engineering','Restored and expanded dams, aqueducts, canals, 50-foot underground wells and waterwheels (Hama, Syria).','هندسة المياه'],
 ['Geography','Classified climate zones; calculated the Earth’s circumference within nine miles; atlases, The Book of Roads and Provinces, The Book of Countries, pilgrim guides, a 30-volume travel encyclopedia.','الجغرافيا'],
 ['Navigation','Perfected the magnetic compass (learned from China) and the astrolabe (adapted from Greece).','الملاحة']]},
+{t:'ar', h:`أصل الكلمات: <b>Algebra</b> من «الجَبْر» في عنوان كتاب الخوارزمي «الجبر والمقابلة»؛ الجبر لغةً هو إصلاح الكسر وإكماله (كما يُجبَر العظم)، أي نقل الحدود لإكمال المعادلة. <b>Algorithm</b> من اسم «الخوارزمي» نفسه بعد أن نطقه اللاتين <i>Algoritmi</i>. <b>Zero</b> و<b>Cipher</b> كلاهما من «صِفْر»، أي الفارغ.`},
 {t:'tip', h:`Notice the pattern for the "bridge" argument: zero from India, compass from China, astrolabe from Greece, all improved and passed on to Europe.`}
 ]},
 {title:'Medicine', ar:'الطب', blocks:[
@@ -342,6 +350,7 @@ sections:[
 {t:'vs', a:['What non-Muslims could do (before about 1050)',`<ul><li>Not forced into ghettoes or special areas</li><li>Not slaves</li><li>Free to follow their faith; not forced to convert or die</li><li>Not banned from any profession</li><li>Could work in the civil service; one Emir had a Christian head of his bodyguard</li><li>Contributed to society and culture</li></ul>`], b:['The conditions',`<ul><li>Acknowledge Islamic superiority and accept Islamic power</li><li>Pay the <b>jizya</b> tax (sometimes higher rates of other taxes)</li><li>Avoid blasphemy; not try to convert Muslims</li><li>Not practise too visibly: loud bell-ringing, chanting and public processions were restricted</li></ul>`]},
 {t:'p', h:`These rules would be unacceptable today, but they were "quite ahead of their period": conquered peoples at that time could expect much worse.`},
 {t:'def', term:'Mozarabs', ar:'المستعربون', h:`Christians in Islamic Spain who assimilated parts of Muslim culture: learning Arabic, adopting their rulers' clothes (some Christian women even wore the veil) or taking Arabic names. A clear example of acculturation (Unit 1).`},
+{t:'ar', h:`«المستعربون» من الفعل «استعرب»: صار مثل العرب في اللغة واللباس والأسماء دون أن يصبح مسلمًا. هذا هو المثاقفة (acculturation) من الوحدة الأولى.`},
 {t:'h3', h:'Why did Muslim rulers tolerate other faiths?'},
 {t:'cards', items:[
 ['1. Same God','Judaism and Christianity were monotheistic, so arguably worshipped the same God, despite not accepting Muhammad and the Quran.'],

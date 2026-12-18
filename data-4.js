@@ -10,6 +10,7 @@ sections:[
 {t:'p', h:`About <b>97% of Egypt is uninhabitable desert</b>. What saved it was the <b>Nile</b>, the longest river in the world, flowing <b>northward</b> from the heart of Africa to a broad delta on the Mediterranean.`},
 {t:'time', items:[['Late June','The waters rise','They overflow the banks and spread over the land'],['Summer','The flood peaks','The water stays high for several months'],['October','The water recedes','Back to normal channels'],['Mid-November','The flood is over','It leaves rich black soil: the best farmland of the ancient world']]},
 {t:'vs', a:['Kemet: "the Black Land"',`<p>The rich black earth left by the flood along the river, where people lived and farmed. The Egyptians’ own name for their country.</p>`], b:['Deshret: "the Red Land"',`<p>The deadly desert around the valley. (The name Deshret comes from the summary notes and study guide, not the lecture.)</p>`]},
+{t:'ar', h:`<b>Kemet</b> = «الأرض السوداء»: الطمي الأسود الخصب الذي يتركه فيضان النيل. <b>Deshret</b> = «الأرض الحمراء»: الصحراء القاتلة. فالمصريون سمّوا بلدهم باسم التربة التي تعطيهم الحياة. و<b>Hyksos</b> تعني «حكّام الأراضي الأجنبية».`},
 {t:'h3', h:'Three cycles of death and rebirth'},
 {t:'cards', items:[
 ['1. The Nile','Every year the river and the land dried up; just when everything seemed about to die, the flood came and the land was reborn. Its regularity felt like a cosmic rhythm.','النيل'],

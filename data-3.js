@@ -6,6 +6,7 @@ exam:['Greece essay: your best evidence','Agriculture essay'],
 src:[['Mesopotamia: the World\u2019s Earliest Civilization, first chapter (23 pages)','pdf'],['Mesopotamia rewritten notes','pdf'],['Gods, cities as divine homes, the Tower of Babel, Gilgamesh (5 photos)','slides'],['A short version of the Epic of Gilgamesh','drive'],['BAHS1914 course book (146 pages, Pondicherry University), Unit I (Sumer) and Unit III (Babylon, Hittites, Assyria, Chaldeans)','drive']],
 sections:[
 {title:'The land between the rivers', ar:'أرض ما بين النهرين', blocks:[
+{t:'ar', h:`<b>Mesopotamia</b> كلمة يونانية: <i>mesos</i> = وسط/بين، و<i>potamos</i> = نهر، أي «بلاد ما بين النهرين»: دجلة والفرات. والعرب سمّوا شمالها «الجزيرة» وجنوبها «العراق».`},
 {t:'def', term:'Mesopotamia', ar:'بلاد ما بين النهرين', h:`From a Greek word meaning "between rivers": the land between the Tigris and the Euphrates. Broadly, eastern Syria, south-eastern Turkey and most of Iraq. The region where the world's earliest civilization developed.`},
 {t:'cards', items:[
 ['Two rivers','The Tigris (about 1,900 km) and Euphrates (about 2,800 km) rise within 80 km of each other in eastern Turkey and flow south-east to the Persian Gulf, where they join as the Shatt al-Arab. The Arabs called them the rāfidān (twin rivers).','دجلة والفرات'],
@@ -45,6 +46,7 @@ sections:[
 ]},
 {title:'Cuneiform: the invention of writing', ar:'الكتابة المسمارية', blocks:[
 {t:'def', term:'Cuneiform', ar:'الخط المسماري', h:`From Latin and Middle French roots meaning "wedge-shaped". The writing system of the ancient Middle East, invented by the Sumerians around the end of the 4th millennium BCE (about 3200 BCE). Its importance is second only to the Phoenician-Greek-Latin alphabet.`},
+{t:'ar', h:`<b>Cuneiform</b> من اللاتينية <i>cuneus</i> أي «الوَتَد» أو الإسفين. وبالعربية «الخط المسماري» لأن العلامات المضغوطة بالقصب في الطين تشبه المسامير. الاسمان يصفان الشكل نفسه.`},
 {t:'steps', items:[['Clay tokens','possible 3D ancestors used for accounting'],['Pictographic tablets','Uruk ledgers: drawings of goods + numbers + names'],['Wedges','clay is bad for curves; a reed pressed harder at the start makes a triangle "head"'],['Syllables','signs used for their sound: gi "reed" also for gi "to return"']]},
 {t:'list', items:[`The first records were <b>lists and ledgers of commodities</b> from Uruk: writing was born for accounting.`,`The <b>Akkadians</b>, Semitic people who arrived around the middle of the 3rd millennium, adopted the script for their very different language.`,`In the 2nd millennium, Akkadian became a <b>lingua franca</b> of the whole Middle East, so cuneiform became a universal medium of communication, used almost until the time of Christ.`,`<b>Sumerian</b> is an agglutinative language (prefixes and suffixes chained to a root) and cannot be linked to any known language family.`]},
 {t:'p', h:`Writing pervaded every aspect of life and created a highly developed <b>bureaucracy</b>, one of the most lasting legacies of the ancient Middle East. Under the Ur III dynasty, scribes kept accounts of thousands of cattle or tens of thousands of bundles of reeds.`},

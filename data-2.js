@@ -90,6 +90,7 @@ sections:[
 ]},
 {title:'What "civilization" means', ar:'معنى الحضارة', blocks:[
 {t:'def', term:'Civilization (etymology)', ar:'الحضارة', h:`From the Latin civilis, civis and civitas, meaning "citizens", "citizen" and "city". The words convey the meaning of "living in a city".`},
+{t:'ar', h:`<b>Civilization</b> من اللاتينية <i>civis</i> (مواطن) و<i>civitas</i> (مدينة): أي العيش في المدينة. والعربية تقول الشيء نفسه: «الحضارة» من «الحَضَر» أي سكان المدن والقرى المستقرين، عكس «البَدْو». ابن خلدون بنى نظريته كلها على هذا الثنائي: البداوة والحضارة.`},
 {t:'quote', h:`A city is "a settlement that serves as a center for smaller settlements, one that possesses one or more shrines of one or more major deities, has extensive granaries [store houses], and, finally, displays an advanced stage of specialization in the crafts."`, by:`Mesopotamia: The World's Earliest Civilization, p. 38 (on the professor’s slide)`},
 {t:'cards', items:[
 ['1. A centre','Smaller villages depend on it.'],

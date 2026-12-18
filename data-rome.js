@@ -23,6 +23,7 @@ sections:[
 ]},
 {title:'The Republic: how Rome governed itself', ar:'الجمهورية الرومانية', blocks:[
 {t:'def', term:'Republic', ar:'الجمهورية', h:`From Latin <i>res publica</i>, "the public thing": a state run by elected officials and a council, not by a king. Rome's Republic was a <b>mixed aristocratic republic</b>: the people voted, but rich old families held most power.`},
+{t:'ar', h:`<b>Republic</b> من اللاتينية <i>res publica</i>: <i>res</i> = شيء/شأن، <i>publica</i> = عام، أي «الشأن العام». وبالعربية «جمهورية» من «الجمهور» أي عامة الناس. الفكرة في الاسمين: الدولة ملك للناس لا للملك.`},
 {t:'cards', items:[
 ['Two consuls','The top magistrates, elected every year; two, so neither could become a king.','القنصلان'],
 ['The Senate','A council of experienced aristocrats who advised the magistrates and controlled money and foreign policy.','مجلس الشيوخ'],
