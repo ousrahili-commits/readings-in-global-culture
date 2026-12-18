@@ -3,7 +3,7 @@ id:'greece', n:6, title:'Ancient Greece', short:'Greece', ar:'اليونان ا�
 blurb:'Mountains and sea, Minoans and Mycenaeans, the Dark Age, the alphabet, the road to democracy, the Persian Wars, Athens vs Sparta, Alexander, Socrates, Plato and Aristotle, and Greek gods, games, theatre, art and science.',
 hook:`Greece gave us democracy, philosophy, theatre and the Olympics, and it is also the civilization people wrongly call "the cradle of all civilization". This unit teaches you everything Greek, and shows exactly how much Greece borrowed from the East.`,
 exam:['Greece essay','Democracy & philosophy'],
-src:[['The Greek Culture, lecture 3','pdf'],['Dark Age and Archaic Greece notes','pdf'],['Ancient Greece presentation (39 slides)','pdf'],['Your notes: Solon, Cleisthenes, the Agora, Athens vs Sparta (4 photos)','notes'],['Your notes: Socrates, Plato and Aristotle (2 photos)','notes'],['Study guide: the Classical Age and Greek culture (sections 7 and 9)','extra'],['BAHS1914 course book (146 pages, Pondicherry University), Unit V (Greece)','drive']],
+src:[['The Greek Culture, lecture 3','pdf'],['Dark Age and Archaic Greece notes','pdf'],['Ancient Greece presentation (39 slides)','pdf'],['Your notes: Solon, Cleisthenes, the Agora, Athens vs Sparta (4 photos)','notes'],['Your notes: Socrates, Plato and Aristotle (2 photos)','notes'],['Study guide: the Classical Age and Greek culture (sections 7 and 9), summarising the course book','extra'],['BAHS1914 course book (146 pages, Pondicherry University), Unit V (Greece)','drive']],
 sections:[
 {title:'Land, sea and the Greek mind', ar:'الأرض والبحر والعقلية اليونانية', blocks:[
 {t:'p', big:1, h:`Roughly <b>80% of mainland Greece is mountainous</b>, with very little flat farmland. Travel over land was hard, so communities grew up isolated in separate valleys and on islands. But no point in Greece is far from the sea, so the Aegean became a highway for trade, colonisation and new ideas. A mild Mediterranean climate encouraged an outdoor, public life: theatres, markets and open-air assemblies.`},
@@ -96,7 +96,7 @@ sections:[
 {t:'ar', h:`دراكون: قوانين قاسية. صولون: ألغى الديون وقسّم الناس حسب الثروة. كليستنيس: أبو الديمقراطية، 10 قبائل ومجلس 500 بالقرعة. والنساء والعبيد والأجانب مستبعدون.`}
 ]},
 {title:'The Classical Age (480–323 BCE): Persia, Athens vs Sparta, Alexander', ar:'العصر الكلاسيكي', blocks:[
-{t:'p', big:1, h:`Your lecture stops at Marathon (490 BCE). The story continues in the study guide: Greece beats the Persian Empire, Athens has its golden age, then Athens and Sparta destroy each other, and a Macedonian king, Alexander, carries Greek culture from Egypt to India.`},
+{t:'p', big:1, h:`Your lecture stops at Marathon (490 BCE). The story continues in the BAHS1914 course book in your professor\u2019s Drive (Unit V) and your study guide: Greece beats the Persian Empire, Athens has its golden age, then Athens and Sparta destroy each other, and a Macedonian king, Alexander, carries Greek culture from Egypt to India.`},
 {t:'time', items:[
 ['490 BCE','Marathon','Athens defeats the Persian king Darius'],
 ['480 BCE','Thermopylae and Salamis','Persia invades again under Xerxes; the Athenian navy wins at Salamis'],

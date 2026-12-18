@@ -55,6 +55,7 @@ sections:[
 {t:'ar', h:`التنوير جعل العقل لا التقليد هو المرجع، فأضعف سلطة الملوك والكنيسة، ونشر التعليم حتى للنساء. لكن صورته "أوروبا العقلانية مقابل عالم التقليد" ثنائية متمركزة أوروبيًا.`}
 ]},
 {title:'Modern culture', ar:'الثقافة الحديثة', blocks:[
+{t:'ex', lab:'Video from your coursepack', h:`Watch: <a href="https://www.youtube.com/watch?v=mX3FrmnD7BM" target="_blank" rel="noopener">A Lecture on Culture and Modernism</a> (John Pistelli), the link printed after the modern culture reading.`},
 {t:'def', term:'Modern culture', ar:'الثقافة الحديثة', h:`The set of norms, expectations, experiences and shared meanings that evolved in the modern era, from as early as the Renaissance to about 1970. Today's period is usually called postmodern. Modern culture reflects its times: art, music, literature and architecture shaped by technology, politics, economics and social movements.`},
 {t:'cards', items:[
 ['Pluralism','Diverse cultural forms, values and beliefs: a melting pot of music, clothes, food and technology.','التعددية'],
@@ -68,6 +69,7 @@ sections:[
 {t:'tip', h:`Link to Unit 1: individualism vs collectivism, acculturation, and Hofstede's "programming". The coursepack also says "culture affects the way we think": our cultural framework organises knowledge and problem-solving.`}
 ]},
 {title:'Postmodern culture', ar:'ثقافة ما بعد الحداثة', blocks:[
+{t:'ex', lab:'Videos from your coursepack', h:`Watch: <a href="https://www.youtube.com/watch?v=F684-pRIv1Y" target="_blank" rel="noopener">What Is Postmodernism and How Does It Affect Our Culture Today?</a> (Dr Jamie Dew, Lifeway) and <a href="https://www.youtube.com/watch?v=WYiWz3sMO_I" target="_blank" rel="noopener">Postmodernism and Culture</a> (tutor2u, A-Level Sociology), the two links at the end of the postmodern reading.`},
 {t:'def', term:'Postmodernism', ar:'ما بعد الحداثة', h:`The idea that individuals have the intelligence and the right to decide for themselves what truth is, based on their own research, experience and relationships rather than on the truth accepted by parents, government or church. The term was first used in the 1870s but spread only in the late 20th and early 21st centuries.`},
 {t:'vs', a:['Modern culture',`<p>Social progress, coherence, universality, the whole.</p>`], b:['Postmodern culture',`<p>Diversity, difference, the particular over the global, the fragment over the whole; progress narratives seen as incomplete and contradictory.</p>`]},
 {t:'def', term:'Jean-François Lyotard', ar:'ليوتار', h:`Author of The Postmodern Condition: A Report on Knowledge (1984), the definitive account. He defined the postmodern condition as "incredulity toward meta-narratives".`},

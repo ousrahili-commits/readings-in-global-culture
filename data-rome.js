@@ -2,11 +2,11 @@ UNITS.push({
 id:'rome', n:7, title:'Ancient Rome', short:'Rome', ar:'روما القديمة',
 blurb:'From a small city to an empire around the whole Mediterranean, Morocco included: the Republic, Caesar and Augustus, Roman society and women, gods, games, law and engineering.',
 hook:`Rome started as a small town on the river Tiber and ended up ruling every coast of the Mediterranean, including northern Morocco. It took Greek culture, added law, roads and concrete, and passed it all to Europe and the Islamic world. This unit tells the whole story, and shows why a "Greece → Rome → Europe" line is too simple.`,
-exam:['Study guide (BAHS): Units 5.3 and 5.4','Links to gender and Eurocentrism'],
-src:[['Study guide, Units 5.3–5.4','extra'],['Gender in Ancient Greece and Rome','drive'],['BAHS1914 course book (146 pages, Pondicherry University), Unit V (Rome)','drive']],
+exam:['Course book (Drive): Unit V','Links to gender and Eurocentrism'],
+src:[['BAHS1914 course book (146 pages, Pondicherry University), Unit V (Rome)','drive'],['Gender in Ancient Greece and Rome','drive'],['Study guide, Units 5.3–5.4 (summary of the course book)','extra']],
 sections:[
 {title:'From a small town to a world power', ar:'من بلدة صغيرة إلى قوة عالمية', blocks:[
-{t:'warn', lab:'Where this unit comes from', h:`Your professors' slides do not have a Rome lecture, and the 2025 papers never asked about Rome. This unit comes from the study guide (Units 5.3 and 5.4) plus standard history. Learn it for comparisons ("Greece vs Rome", "women in Greece and Rome") and for Eurocentrism essays.`},
+{t:'tip', lab:'Where this unit comes from', h:`Rome is in your professor\u2019s Drive: the <b>BAHS1914 course book</b> (Unit V, "Greek and Roman Civilizations") and the handout <b>Gender in Ancient Greece and Rome</b>. Your study guide summarises the same book (Units 5.3 and 5.4). There is no separate Rome slideshow, and the 2025 papers did not ask about Rome, so learn it especially for comparisons ("Greece vs Rome", "women in Greece and Rome") and for Eurocentrism essays.`},
 {t:'p', big:1, h:`Legend says the twins <b>Romulus and Remus</b>, raised by a she-wolf, founded Rome in <b>753 BCE</b>. Historians simply say that villages on seven hills by the river Tiber, in central Italy, grew into a town ruled by kings, the last of them <b>Etruscans</b>, a people from northern Italy who taught Rome a lot about building and religion.`},
 {t:'steps', items:[['Kingdom','753–509 BCE','1'],['Republic','509–27 BCE: rule by elected magistrates and the Senate','2'],['Empire','27 BCE–476 CE in the West; the East lasts until 1453','3']]},
 {t:'time', items:[
@@ -78,7 +78,7 @@ sections:[
 {t:'ar', h:`أخذ الرومان آلهة الإغريق وغيّروا أسماءها (زيوس = جوبيتر). أحبوا المصارعة في الكولوسيوم وسباق العربات والحمامات العامة. واللاتينية هي أصل الفرنسية والإسبانية والإيطالية.`}
 ]},
 {title:'Law, engineering and the legacy of Rome', ar:'القانون والهندسة والإرث', blocks:[
-{t:'p', big:1, h:`The study guide calls <b>Roman law</b> Rome's greatest lasting achievement. It grew in four steps:`},
+{t:'p', big:1, h:`The course book and study guide call <b>Roman law</b> Rome's greatest lasting achievement. It grew in four steps:`},
 {t:'steps', items:[['Twelve Tables','451–450 BCE: first written laws'],['Jus civile','law for Roman citizens'],['Jus gentium','"law of nations", shared with non-citizens'],['Corpus Juris Civilis','the code of the Eastern emperor Justinian (6th century CE)']]},
 {t:'cards', items:[
 ['Presumption of innocence','You are innocent until proven guilty.'],

@@ -308,6 +308,7 @@ sections:[
 {t:'ar', h:`الورق من الصين، ألف ليلة وليلة، ابن طفيل، الخط العربي والزخرفة، زرياب في قرطبة، والشطرنج والبولو إلى أوروبا.`}
 ]},
 {title:'Al-Andalus: Islamic Spain (711–1492)', ar:'الأندلس', blocks:[
+{t:'ex', lab:'Videos from your coursepack', h:`Watch: <a href="https://www.youtube.com/watch?v=d3SsYi17_F0" target="_blank" rel="noopener">Muslim Spain with Professor Brian Catlos</a> (The Ismaili, episode 8) and <a href="https://www.youtube.com/watch?v=bpINzHb_opc" target="_blank" rel="noopener">Al Andalus: the Islamic golden age in Muslim Spain</a> (5Pillars). They are the two links printed at the end of the Islamic Spain reading.`},
 {t:'quote', h:`"Any attempt to understand the history and culture of the Iberian peninsula must take account of that ‘incredible Islamic legacy’."`, by:'Richard Fletcher, Islamic Spain: the quote opening your coursepack chapter, and the 2025 make-up essay question'},
 {t:'p', big:1, h:`For more than three centuries in medieval Spain, <b>Muslims, Jews and Christians lived together</b> and prospered in a multicultural civilization, contributing to poetry, art, architecture, music, dining etiquette, science, agriculture, medicine, engineering, navigation, textiles and hydraulic technology. The coursepack even says it "brought a degree of civilisation to Europe that matched the heights of the Roman Empire and the Italian Renaissance".`},
 {t:'time', items:[

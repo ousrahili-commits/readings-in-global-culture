@@ -31,6 +31,7 @@ sections:[
 {t:'ar', h:`الأعراف: كيف "يجب" أن يتصرف كل جنس. الأدوار: الوظائف الناتجة عنها. النظام الأبوي: سلطة الرجال. التمييز الجنسي يحافظ عليه، وكراهية النساء أقصى أشكاله.`}
 ]},
 {title:'Gender is in flux', ar:'النوع الاجتماعي متغيّر', blocks:[
+{t:'ex', lab:'Reading from your gender slides', h:`Read: <a href="https://oxfordre.com/americanhistory/view/10.1093/acrefore/9780199329175.001.0001/acrefore-9780199329175-e-427" target="_blank" rel="noopener">New Women in Early 20th-Century America</a> (Oxford Research Encyclopedia of American History), linked at the end of the Gender slides.`},
 {t:'p', h:`Gender experiences change over a lifetime and across generations as social, legal and technological changes reshape values. Two proofs from the slides:`},
 {t:'cards', items:[
 ['Louis XIV in high heels (1701)','In the portrait by Hyacinthe Rigaud, the French king wears high heels. In 16th–17th-century Europe, aristocratic men wore elaborate heels as a sign of wealth, power and masculinity. Western women only adopted them in the mid-19th century, linked to the growing sexualisation of women with the camera.'],
