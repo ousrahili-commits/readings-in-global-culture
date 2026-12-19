@@ -1,6 +1,9 @@
 {
 const U = window.UNITS || [];
 const EX = window.EXAM || {};
+const CH = window.CHAPTERS || {};
+// Colour family per unit: culture, first civilizations, Greece & Rome, China & Islam, gender & modernity.
+const FAM = {culture:1,lenses:1,origins:2,mesopotamia:2,egypt:2,greece:3,rome:3,china:4,islam:4,gender:5,modern:5};
 const $ = s => document.querySelector(s);
 const main = $('#main');
 const KEY = 'rigc-progress-v1';
@@ -31,7 +34,7 @@ let tt; function toast(m){ const t=$('#toast'); t.textContent=m; t.classList.add
 function paintNav(){
   const cur = (location.hash||'#home').slice(1);
   $('#nav').innerHTML = `<a href="#home" class="${cur==='home'?'on':''}"><span class="n">★</span><span>Start here</span></a>
-  <h4>Units</h4>` + U.map(u=>`<a href="#${u.id}" class="${cur===u.id||cur.startsWith(u.id+'-')?'on':''}"><span class="n">${u.n}</span><span>${u.short||u.title}</span><span class="p"><i style="width:${pct(u)}%"></i></span></a>`).join('') +
+  <h4>Units</h4>` + U.map(u=>`<a href="#${u.id}" class="g${FAM[u.id]} ${cur===u.id||cur.startsWith(u.id+'-')?'on':''}"><span class="n">${u.n}</span><span>${u.short||u.title}</span><span class="p"><i style="width:${pct(u)}%"></i></span></a>`).join('') +
   `<h4>Exam tools</h4><a href="#exam" class="${cur==='exam'||cur.startsWith('exam-')?'on':''}"><span class="n">✎</span><span>Exam room</span></a>
   <a href="#mock" class="${cur==='mock'?'on':''}"><span class="n">?</span><span>Mock exam</span></a>
   <a href="#glossary" class="${cur==='glossary'?'on':''}"><span class="n">A</span><span>Glossary</span></a>`;
@@ -93,6 +96,17 @@ const hero = `<svg viewBox="0 0 640 380" role="img" aria-label="An ancient skyli
 <g fill="#2b6b3f">${[[120,252],[262,262],[588,256]].map(([x,y])=>`<rect x="${x}" y="${y}" width="4" height="40" fill="#6b4226"/><path d="M${x+2} ${y} q-18 -4 -26 8 q12 -12 26 -8 q-6 -16 -20 -16 q16 2 20 16 q8 -16 22 -14 q-16 4 -20 14 q18 -2 24 10 q-12 -8 -26 -10Z"/>`).join('')}</g>
 </svg>`;
 
+// The river: 11 units and the exam as stops, each ringed with its progress.
+function river(cols, w, r){
+  const stops = [...U.map(u=>({id:u.id, n:u.n, t:u.short, p:pct(u), g:FAM[u.id]})), {id:'exam', n:'✎', t:'Exam room', p:P.mock||0, g:0}];
+  const gap = w/cols, row = 150, rows = Math.ceil(stops.length/cols);
+  const at = i => { const y=Math.floor(i/cols), x=i%cols; return [gap*((y%2?cols-1-x:x)+.5), 46+y*row]; };
+  let d = '';
+  stops.forEach((_,i)=>{ const [x,y]=at(i); if(!i) d=`M${x} ${y}`; else if(i%cols) d+=` L${x} ${y}`; else { const [a,b]=at(i-1), o=(Math.floor(i/cols)%2?1:-1)*gap*.42; d+=` C${a+o} ${b} ${x+o} ${y} ${x} ${y}`; } });
+  return `<svg class="river r${cols}" viewBox="0 0 ${w} ${rows*row-10}" role="group" aria-label="Map of the module: choose a stop"><path class="bank" d="${d}"/><path class="flow" d="${d}"/>${stops.map((s,i)=>{ const [x,y]=at(i), c=2*Math.PI*r;
+    const l=[]; s.t.split(' ').forEach(t=>{ if(l.length && (l[l.length-1]+' '+t).length<=14) l[l.length-1]+=' '+t; else l.push(t); });
+    return `<a href="#${s.id}" class="stop g${s.g}" aria-label="${typeof s.n==='number'?'Unit '+s.n+': ':''}${s.t}, ${s.p}% done"><circle class="disc" cx="${x}" cy="${y}" r="${r}"/><circle class="ringp" cx="${x}" cy="${y}" r="${r}" transform="rotate(-90 ${x} ${y})" stroke-dasharray="${c*s.p/100} ${c}"/><text class="no" x="${x}" y="${y+10}">${s.n}</text>${l.map((t,k)=>`<text class="nm" x="${x}" y="${y+r+24+k*18}">${t}</text>`).join('')}</a>`; }).join('')}</svg>`;
+}
 function home(){
   const last = U.find(u=>u.id===P.last);
   return `<section class="hero view"><div class="in">
@@ -102,7 +116,8 @@ function home(){
       <p>The whole S3 module, explained like a story: culture, Eurocentrism, the first farmers, Mesopotamia, Egypt, Greece, Rome, China, the Islamic Golden Age and al-Andalus, gender and myths, and the road from the Enlightenment to postmodernity. Read a unit, then prove it with flashcards, quizzes and games.</p>
       <div class="row">${last?`<a class="btn main" href="#${last.id}">Continue Unit ${last.n}: ${last.short}</a><a class="btn ghost" href="#exam">Exam room</a>`:`<a class="btn main" href="#${U[0]?.id}">Start Unit 1</a><a class="btn ghost" href="#exam">Go to the Exam room</a>`}</div>
     </div>
-    <div>${hero}</div></div></section>
+    <div class="arch">${hero}</div></div>
+    <div class="rivers"><h2 class="h2">Follow the river</h2><p>Every stop is a unit. The ring around it fills as you practise. <span class="ar">كل محطة هي وحدة</span></p>${river(4,1000,36)}${river(2,360,32)}</div></section>
 
   <section class="band"><div class="wide">
     <h2 class="h2">How your exam works</h2>
@@ -116,23 +131,28 @@ function home(){
   <section class="band" style="padding-top:0"><div class="wide">
     <h2 class="h2">The ${U.length} units</h2>
     <p class="lede">Go in order: Units 1 and 2 are the tools you'll use to judge every civilization after them. The bar on each card fills as you practise.</p>
-    <div class="units">${U.map(u=>`<a class="unit" href="#${u.id}"><div class="num">${u.n}</div><h3>${u.title}</h3><span class="ar">${u.ar}</span><p>${u.blurb}</p><div class="p"><i style="width:${pct(u)}%"></i></div></a>`).join('')}</div>
+    <div class="units">${U.map(u=>`<a class="unit g${FAM[u.id]}" href="#${u.id}"><div class="num">${u.n}</div><h3>${u.title}</h3><span class="ar">${u.ar}</span><p>${u.blurb}</p><div class="p"><i style="width:${pct(u)}%"></i></div></a>`).join('')}</div>
   </div></section>
 
   <section class="band" style="padding-top:0"><div class="wide">
     <h2 class="h2">How to use this site</h2>
     <div class="how">
       <div><b>1. Read the story</b>Each unit explains the material in order, with diagrams. Answer the orange "think first" questions before you click.</div>
-      <div><b>2. Watch the coloured boxes</b>Blue = definition to learn word for word. Orange = exam tip. Green = memory trick. Red = sources disagree, write what the box says.</div>
+      <div><b>2. Watch the coloured boxes</b>A big term in a tinted box = definition to learn word for word. Orange = exam tip. Green = memory trick. Red = sources disagree, write what the box says.</div>
       <div><b>3. Practise</b>Flashcards, a quiz, an ordering game and a matching game close every unit. They fill your progress bar and your rank.</div>
       <div><b>4. Write</b>The Exam room has every past question with a full essay plan, the source conflicts solved, and a mock exam.</div>
     </div>
-    <p class="hint" style="margin-top:16px">Arabic lines are there to help you understand. Write your exam in English. Your progress is saved in this browser only. Flashcard keys: ← → to move, F to flip, K for "I know it".</p>
+    <p class="hint" style="margin-top:16px">Every section ends with an explanation in Darija (شرح بالدارجة); tap it to fold it. Write your exam in English. Your progress is saved in this browser only. Flashcard keys: ← → to move, F to flip, K for "I know it".</p>
     <div class="row" style="margin-top:12px"><button class="btn plain" id="reset">Reset my progress</button></div>
   </div></section>`;
 }
 
+const chOpen = c => `<div class="chap"><div class="wrap"><h2>${c.title}</h2><p>${c.idea}</p><p class="ar">${c.ar}</p></div></div>`;
+const darija = t => t ? `<details class="dar" open><summary>شرح بالدارجة</summary><p dir="rtl" lang="ar">${t}</p></details>` : '';
+const examCard = c => `<div class="asks"><h3>The exam asks</h3><p class="aq">${c.exam[0]}</p><details><summary>Show the model answer</summary><p>${c.exam[1]}</p></details></div>`;
+const trapCard = c => `<div class="trap"><h3>Trap</h3><p>${c.trap}</p></div>`;
 function unitView(u){
+  const chs = CH[u.id]||[], chOf = k => chs.findLast(c=>c.from<=k), ends = k => k===u.sections.length-1 || chs.some(c=>c.from===k+1);
   const i = U.indexOf(u), prev = U[i-1], next = U[i+1];
   return `<section class="uhead band view"><div class="wrap">
     <div class="k"><span class="bignum">${u.n}</span><div><h1>${u.title}</h1><span class="ar">${u.ar}</span></div></div>
@@ -141,7 +161,7 @@ function unitView(u){
     ${u.src?`<details class="srcs"><summary>Built from ${u.src.filter(x=>x[1]!=='extra').length} of your course files${u.src.some(x=>x[1]==='extra')?' + extra reading':''}</summary><ul>${u.src.map(x=>`<li class="${x[1]}"><b>${({slides:'Slide photos',pdf:'Lecture PDF',notes:'Class notes',drive:'Prof\u2019s Drive',extra:'Extra'})[x[1]]}</b> ${x[0]}</li>`).join('')}</ul></details>`:''}
   </div></section>
   <nav class="toc" aria-label="Sections">${u.sections.map((s,k)=>`<a href="#${u.id}-${k+1}">${k+1}. ${s.title}</a>`).join('')}<a class="go" href="#${u.id}-practice">Practice</a></nav>
-  ${u.sections.map((s,k)=>`<section class="sec" id="${u.id}-${k+1}"><div class="wrap"><h2><span><span class="sn">${k+1}.</span> ${s.title}</span>${s.ar?`<span class="ar">${s.ar}</span>`:''}</h2>${s.blocks.map(blk).join('')}</div></section>`).join('')}
+  ${u.sections.map((s,k)=>{ const c=chOf(k); return `${c&&c.from===k?chOpen(c):''}<section class="sec" id="${u.id}-${k+1}"><div class="wrap"><h2><span><span class="sn">${k+1}.</span> ${s.title}</span>${s.ar?`<span class="ar">${s.ar}</span>`:''}</h2>${s.blocks.map(blk).join('')}${c?darija(c.lines[k-c.from]):''}${c&&ends(k)?`<div class="duo">${examCard(c)}${trapCard(c)}</div>`:''}</div></section>`; }).join('')}
   <section class="band practice" id="${u.id}-practice"><div class="wrap">
     <h2 class="h2">Practice zone</h2><p class="lede" style="margin-bottom:0">Prove you know Unit ${u.n}. Every round earns XP.</p>
     <div class="tabs" role="tablist">
@@ -257,11 +277,38 @@ function bindPractice(u){
   run(document.querySelector('.tabs button')?.dataset.tab);
 }
 
-function examView(){
-  return `<section class="uhead band view"><div class="wrap"><div class="k"><span class="bignum">✎</span><div><h1>Exam room</h1><span class="ar">غرفة الامتحان</span></div></div>
-  <p class="hook">${EX.hook||''}</p></div></section>
-  <nav class="toc">${(EX.sections||[]).map((s,k)=>`<a href="#exam-${k+1}">${s.title}</a>`).join('')}<a class="go" href="#mock">Mock exam</a></nav>
-  ${(EX.sections||[]).map((s,k)=>`<section class="sec" id="exam-${k+1}"><div class="wrap"><h2><span>${s.title}</span>${s.ar?`<span class="ar">${s.ar}</span>`:''}</h2>${s.blocks.map(blk).join('')}</div></section>`).join('')}`;
+// Exam room: a hub that looks like the paper, then one tool at a time (#exam-1..9 are the written sections).
+const allCh = U.flatMap(u=>(CH[u.id]||[]).map(c=>({u,c})));
+const ESS = [...U.flatMap(u=>u.sections), ...(EX.sections||[])].flatMap(s=>s.blocks).filter(b=>b.t==='essay');
+const isP1 = b => /Part I\b/.test(b.meta||''), isPast = b => /2025/.test(b.meta||'');
+const byUnit = f => U.filter(u=>CH[u.id]).map(u=>`<div class="g${FAM[u.id]}"><h3 class="bu"><a href="#${u.id}">${u.n}. ${u.title}</a></h3>${CH[u.id].map(f).join('')}</div>`).join('');
+const TOOLS = {
+  bank: {title:'Question bank', ar:'بنك الأسئلة', d:`${ESS.length} full questions with a plan or a model answer`, html:()=>{
+    const grp = (t,l) => l.length ? `<h3>${t}</h3>${l.map(essay).join('')}` : '';
+    return `<p>Choose a question, write your own plan on paper first, then open the parts and compare.</p>${[['Part I · paragraph, 4 points',isP1],['Part II · essay, 16 points',b=>!isP1(b)]].map(([t,f])=>`<h2 class="pt">${t}</h2>${grp('From the 2025 papers',ESS.filter(b=>f(b)&&isPast(b)))}${grp('Likely and practice questions',ESS.filter(b=>f(b)&&!isPast(b)))}`).join('')}`; }},
+  answers: {title:'Short model answers', ar:'أجوبة نموذجية', d:`${allCh.length} questions, one per chapter`, html:()=>`<p>Say your answer out loud, then open it.</p>${byUnit(examCard)}`},
+  traps: {title:'Every trap', ar:'الأخطاء الشائعة', d:`${allCh.length} mistakes to avoid. Read them the night before`, html:()=>byUnit(trapCard)},
+};
+const SEC_D = ['What each part wants, and how to use your time','All the questions from the final and the make-up','What could come next, with a quick plan for each','Openings, links and concepts to reuse','Where your files contradict each other, solved','Every date of the module on one line','Where each part of this site comes from','The links your professors gave','What is missing from your files'];
+const toolOf = id => TOOLS[id] || (s => s && {title:s.title, ar:s.ar, html:()=>s.blocks.map(blk).join('')})((EX.sections||[])[id-1]);
+const tile = id => { const t = toolOf(id); return t ? `<a class="tile" href="#exam-${id}"><b>${t.title}</b><span class="ar">${t.ar||''}</span><span>${t.d||SEC_D[id-1]||''}</span></a>` : ''; };
+const STAGES = [['Know the paper','اعرف الامتحان',[1,2,3]],['Practise writing','تدرّب على الكتابة',['bank','answers',4]],['Last revision','المراجعة الأخيرة',['traps',6,5]]];
+function examView(id){
+  const t = id && toolOf(id);
+  if (t) return `<section class="exbar view"><div class="wrap"><a class="back" href="#exam">← Exam room</a><h1>${t.title}</h1><span class="ar">${t.ar||''}</span></div></section>
+  <section class="sec view" id="exam-${id}"><div class="wrap">${t.html()}</div></section>
+  <div class="next"><a href="#exam"><small>← Back</small><b>Exam room</b></a><a href="#mock" style="text-align:right"><small>Test yourself →</small><b>Mock exam</b></a></div>`;
+  return `<section class="exhero view"><div class="exin"><div>
+    <h1>Exam room</h1><span class="ar">غرفة الامتحان</span><p>${EX.hook||''}</p>
+    <div class="row"><a class="btn main" href="#mock">Start a mock exam</a><a class="btn ghost" href="#exam-bank">Open the question bank</a></div></div>
+    <div class="paper" role="img" aria-label="The exam paper: Part I is 4 points, Part II is 16 points">
+      <div class="ph"><b>Readings in Global Culture</b><span>20 points</span></div>
+      <div class="scale"><i>4</i><i>16</i></div>
+      <div class="pq"><b>Part I. A paragraph</b><span>One culture concept. Choose 1 question of 2.</span></div>
+      <div class="pq"><b>Part II. An essay</b><span>The civilizations. Choose 1 topic of 2.</span></div>
+    </div></div></section>
+  <section class="band"><div class="wide">${STAGES.map(([h,ar,ids])=>`<h2 class="h2 st">${h} <span class="ar">${ar}</span></h2><div class="tiles">${ids.map(tile).join('')}</div>`).join('')}
+    <h2 class="h2 st">About your files <span class="ar">مصادرك</span></h2><ul class="plainl">${[7,8,9].map(i=>toolOf(i)?`<li><a href="#exam-${i}">${toolOf(i).title}</a> <span>${SEC_D[i-1]}</span></li>`:'').join('')}</ul></div></section>`;
 }
 const POOL = U.flatMap(x=>(x.quiz||[]).map(q=>Object.assign({u:x}, q)));
 function mockView(){
@@ -276,7 +323,7 @@ let IDX = null;
 function lessonIndex(){
   if (IDX) return IDX;
   IDX = [];
-  U.forEach(u=>u.sections.forEach((s,k)=>IDX.push({u, k, title:s.title, text:strip(s.blocks.map(b=>[b.h,b.term,b.q,b.a,b.a&&b.a[1],b.b&&b.b[1],(b.items||[]).flat().join(' '),(b.rows||[]).flat().join(' '),(b.parts||[]).flat().join(' ')].filter(x=>typeof x==='string').join(' ')).join(' '))})));
+  U.forEach(u=>u.sections.forEach((s,k)=>IDX.push({u, k, title:s.title, text:strip(((CH[u.id]||[]).flatMap(c=>c.lines)[k]||'')+' '+s.blocks.map(b=>[b.h,b.term,b.q,b.a,b.a&&b.a[1],b.b&&b.b[1],(b.items||[]).flat().join(' '),(b.rows||[]).flat().join(' '),(b.parts||[]).flat().join(' ')].filter(x=>typeof x==='string').join(' ')).join(' '))})));
   (EX.sections||[]).forEach((s,k)=>IDX.push({u:null, k, title:s.title, text:strip(s.blocks.map(b=>[b.h,(b.items||[]).flat().join(' '),(b.rows||[]).flat().join(' '),(b.parts||[]).flat().join(' ')].filter(x=>typeof x==='string').join(' ')).join(' '))}));
   return IDX;
 }
@@ -313,10 +360,11 @@ function route(){
     main.dataset.u = u.id;
     if (P.last !== u.id) { P.last = u.id; try { localStorage.setItem(KEY, JSON.stringify(P)); } catch(e) {} }
   }
-  else if (h.startsWith('exam')) { if (main.dataset.u !== 'exam') html = examView(); main.dataset.u='exam'; if(h!=='exam') target=h; else if (html === undefined) window.scrollTo(0,0); }
+  else if (h.startsWith('exam')) { html = examView(h.slice(5)); main.dataset.u='exam'; }
   else if (h==='mock') { html = mockView(); main.dataset.u='mock'; after = () => startMock(); }
   else if (h==='glossary') { html = glossView(); main.dataset.u='glossary'; after = () => { paintGloss(''); $('#q').addEventListener('input', e=>paintGloss(e.target.value)); }; }
   else { html = home(); main.dataset.u='home'; }
+  main.className = u ? 'g'+FAM[u.id] : '';
   if (html !== undefined) { main.innerHTML = html + `<div class="foot">Built from the course slides, lectures, readings, coursepack and class notes. Arabic is a study aid only: write the exam in English.</div>`; if(!target) window.scrollTo(0,0); }
   after && after();
   if (target) goTo(target, html?60:0);
