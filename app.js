@@ -2,6 +2,13 @@
 const U = window.UNITS || [];
 const EX = window.EXAM || {};
 const CH = window.CHAPTERS || {};
+// Arabic: the full translation of every definition, and names for the cards that had none.
+const TERM = {}, key = t => t.replace(/<[^>]+>/g,'').replace(/\(.*?\)/g,'').trim().toLowerCase();
+U.forEach(u=>{ let d = 0; u.sections.forEach((s,k)=>{ const c = [...(window.ARABIC?.cards[u.id+'.'+k]||[])]; s.blocks.forEach(b=>{
+  if (b.t==='def') { b.arh = window.ARABIC?.defs[u.id]?.[d++]; if (b.ar) TERM[key(b.term)] = b.ar; }
+  if (b.t==='cards') b.items.forEach(i=>{ if (!i[2] && c.length) i[2] = c.shift(); if (i[2]) TERM[key(i[0])] ||= i[2]; });
+}); }); });
+(EX.glossary||[]).forEach(g=>{ TERM[key(g[0])] ||= g[1]; });
 // Colour family per unit: culture, first civilizations, Greece & Rome, China & Islam, gender & modernity.
 const FAM = {culture:1,lenses:1,origins:2,mesopotamia:2,egypt:2,greece:3,rome:3,china:4,islam:4,gender:5,modern:5};
 const $ = s => document.querySelector(s);
@@ -47,7 +54,7 @@ function blk(b){
   switch(b.t){
     case 'p': return `<p class="${b.big?'story':''}">${b.h}</p>`;
     case 'h3': return `<h3>${b.h}</h3>`;
-    case 'def': return `<div class="box def"><span class="lab">Definition</span><div class="term">${b.term}${b.ar?` <span class="ar">${b.ar}</span>`:''}</div><p>${b.h}</p></div>`;
+    case 'def': return `<div class="box def"><span class="lab">Definition</span><div class="term">${b.term}${b.ar?` <span class="ar">${b.ar}</span>`:''}</div><p>${b.h}</p>${b.arh?`<p class="arh" dir="rtl" lang="ar">${b.arh}</p>`:''}</div>`;
     case 'ex': case 'tip': case 'mem': case 'warn': return `<div class="box ${b.t}"><span class="lab">${b.lab||lab[b.t]}</span><p>${b.h}</p></div>`;
     case 'ar': return `<div class="arline">${b.h}</div>`;
     case 'quote': return `<div class="quote">${b.h}${b.by?`<small>${b.by}</small>`:''}</div>`;
@@ -138,7 +145,7 @@ function home(){
     <h2 class="h2">How to use this site</h2>
     <div class="how">
       <div><b>1. Follow the story</b>Every section tells you what happened and why. It stops to make you guess: choose an answer and the story goes on. The people in the stories are invented, the facts are not.</div>
-      <div><b>2. Open the details</b>When the story is clear, open "Every detail for the exam" under it. A big term in a tinted box = definition to learn word for word. Orange = exam tip. Green = memory trick. Red = sources disagree, write what the box says.</div>
+      <div><b>2. Stop at the boxes</b>When the story reaches a new idea, its definition appears right there in English and Arabic, with the table or the timeline that goes with it. Longer parts are folded: tap the + to open them. Orange = exam tip, green = memory trick, red = sources disagree.</div>
       <div><b>3. Practise</b>Flashcards, a quiz, an ordering game and a matching game close every unit. They fill your progress bar and your rank.</div>
       <div><b>4. Write</b>The Exam room has every past question with a full essay plan, the source conflicts solved, and a mock exam.</div>
     </div>
@@ -149,26 +156,28 @@ function home(){
 
 const chOpen = c => `<div class="chap"><div class="wrap"><h2>${c.title}</h2><p>${c.idea}</p><p class="ar">${c.ar}</p></div></div>`;
 const darija = t => t ? `<details class="dar" open><summary>شرح بالدارجة</summary><p dir="rtl" lang="ar">${t}</p></details>` : '';
-// Lessons: a story, a guess that unlocks the rest, what to remember, Darija, then every original detail.
-const STORY = window.STORIES || {};
-const paras = t => t.trim().split(/\n\s*\n/).map(p=>`<p>${p.replace(/\n/g,'<br>')}</p>`).join('');
+// Lessons: a story with its definitions, tables and examples set in at the paragraph that needs them (places.js).
+const STORY = window.STORIES || {}, PLACES = window.PLACES || {};
 const opener = u => u.id==='culture' || u.id==='lenses';
 const dominoes = u => { const d = u.sections[3].blocks.find(b=>b.t==='steps').items; return `<div class="dom"><div class="dom-row" aria-hidden="true">${d.map(x=>`<span><i>${x[0]}</i></span>`).join('')}</div><button class="btn lap" data-dom>Push the first domino</button><ol class="dom-out" aria-live="polite" hidden>${d.map(x=>`<li><b>${x[0]}</b>: ${x[1]}</li>`).join('')}</ol></div>`; };
+const fold = (t, h) => `<details class="alld"><summary><b>${t}</b></summary><div>${h}</div></details>`;
 function tale(u, k){
   const s = STORY[u.id]?.[k]; if (!s) return '';
-  const rest = s.t ? paras(s.t) : '';
-  if (s.domino) return `<div class="tale">${paras(s.s)}</div>${dominoes(u)}<div class="tale">${rest}</div>`;
-  if (!s.ask) return `<div class="tale">${paras(s.s)}</div>`;
+  const B = u.sections[k].blocks, P0 = PLACES[u.id]?.[k] || [];
+  const at = p => P0.filter(x=>x[1]===p).map(([ids,,f])=>{ const bs = ids.map(i=>B[i]); if (!f && bs.length===1 && bs[0].t==='p') return `<div class="crs"><span class="lab">In your course</span>${blk(bs[0])}</div>`; return f ? fold(f, (bs[0].t==='h3'?bs.slice(1):bs).map(blk).join('')) : bs.map(blk).join(''); }).join('');
+  const list = t => t ? t.trim().split(/\n\s*\n/) : [], a = list(s.s), z = list(s.t);
+  const run = (ps, n) => ps.map((p,i)=>`<div class="tale"><p>${p.replace(/\n/g,'<br>')}</p></div>${at(n+i)}`).join('');
+  if (s.domino) return run(a,0) + dominoes(u) + run(z,a.length);
+  if (!s.ask) return run(a,0);
   const id = u.id+'-'+k, seen = P.g?.[id], opts = shuf(s.ask[1].map((o,i)=>({o,ok:!i})));
-  return `<div class="tale">${paras(s.s)}</div><div class="guess" data-g="${id}"><p class="gq">${s.ask[0]}</p><div class="gopts">${opts.map(x=>`<button data-ok="${x.ok?1:0}"${seen?' disabled':''}${seen&&x.ok?' class="ok"':''}>${x.o}</button>`).join('')}</div><button class="linkbtn" data-skip${seen?' hidden':''}>Just tell me</button></div>
-  <div class="tale rest" tabindex="-1"${seen?'':' hidden'}><p class="gwhy"><span></span>${s.ask[2]}</p>${rest}</div>`;
+  return `${run(a,0)}<div class="guess" data-g="${id}"><p class="gq">${s.ask[0]}</p><div class="gopts">${opts.map(x=>`<button data-ok="${x.ok?1:0}"${seen?' disabled':''}${seen&&x.ok?' class="ok"':''}>${x.o}</button>`).join('')}</div><button class="linkbtn" data-skip${seen?' hidden':''}>Just tell me</button></div>
+  <div class="rest" tabindex="-1"${seen?'':' hidden'}><div class="tale"><p class="gwhy"><span></span>${s.ask[2]}</p></div>${at(a.length-.5)}${run(z,a.length)}</div>`;
 }
 const keep = (u, k) => { const s = STORY[u.id]?.[k]; return s?.keep ? `<div class="keep"><h3>Keep this in your head</h3><ul>${s.keep.map(x=>`<li>${x}</li>`).join('')}</ul></div>` : ''; };
 function lesson(u, s, k){
   if (!STORY[u.id]?.[k]) return s.blocks.map(blk).join('');
   if (opener(u)) return tale(u,k) + s.blocks.map(blk).join('') + keep(u,k);
-  const ess = s.blocks.filter(b=>b.t==='essay'), det = s.blocks.filter(b=>b.t!=='essay');
-  return tale(u,k) + keep(u,k) + ess.map(blk).join('') + (det.length ? `<details class="alld"><summary><span><b>Every detail for the exam</b> Definitions, dates, tables and corrections. Nothing removed.</span></summary><div>${det.map(blk).join('')}</div></details>` : '');
+  return tale(u,k) + s.blocks.map((b,i)=>b.t==='essay' ? (s.blocks[i-1]?.t==='h3'?blk(s.blocks[i-1]):'')+blk(b) : '').join('') + keep(u,k);
 }
 const examCard = c => `<div class="asks"><h3>The exam asks</h3><p class="aq">${c.exam[0]}</p><details><summary>Show the model answer</summary><p>${c.exam[1]}</p></details></div>`;
 const trapCard = c => `<div class="trap"><h3>Trap</h3><p>${c.trap}</p></div>`;
@@ -181,7 +190,7 @@ function unitView(u){
     <div class="chips">${(u.exam||[]).map(e=>`<span class="chip hot">${e}</span>`).join('')}<span class="chip">${u.sections.length} sections</span><span class="chip">${u.quiz?.length||0} quiz questions</span></div>
     ${u.src?`<details class="srcs"><summary>Built from ${u.src.filter(x=>x[1]!=='extra').length} of your course files${u.src.some(x=>x[1]==='extra')?' + extra reading':''}</summary><ul>${u.src.map(x=>`<li class="${x[1]}"><b>${({slides:'Slide photos',pdf:'Lecture PDF',notes:'Class notes',drive:'Prof\u2019s Drive',extra:'Extra'})[x[1]]}</b> ${x[0]}</li>`).join('')}</ul></details>`:''}
   </div></section>
-  ${opener(u)?'':`<div class="openall"><button class="linkbtn" data-all>Open every detail in this unit</button></div>`}
+  ${opener(u)?'':`<div class="openall"><button class="linkbtn" data-all>Open all the folded parts</button></div>`}
   <nav class="toc" aria-label="Sections">${u.sections.map((s,k)=>`<a href="#${u.id}-${k+1}">${k+1}. ${s.title}</a>`).join('')}<a class="go" href="#${u.id}-practice">Practice</a></nav>
   ${u.sections.map((s,k)=>{ const c=chOf(k); return `${c&&c.from===k?chOpen(c):''}<section class="sec" id="${u.id}-${k+1}"><div class="wrap"><h2><span><span class="sn">${k+1}.</span> ${s.title}</span>${s.ar?`<span class="ar">${s.ar}</span>`:''}</h2>${lesson(u,s,k)}${c?darija(c.lines[k-c.from]):''}${c&&ends(k)?`<div class="duo">${examCard(c)}${trapCard(c)}</div>`:''}</div></section>`; }).join('')}
   <section class="band practice" id="${u.id}-practice"><div class="wrap">
@@ -203,7 +212,7 @@ function cards(u, el){
   const p = up(u.id); let order = u.cards.map((_,i)=>i), k = 0;
   const draw = () => {
     const c = u.cards[order[k]], known = p.known.includes(order[k]);
-    el.innerHTML = `<div class="fc-stage"><div class="fc" id="fc" tabindex="0" role="button" aria-label="Flip card"><div class="f">${c[0]}<small>tap to flip</small></div><div class="b">${c[1]}</div></div></div>
+    el.innerHTML = `<div class="fc-stage"><div class="fc" id="fc" tabindex="0" role="button" aria-label="Flip card"><div class="f">${c[0]}${TERM[key(c[0])]?`<span class="ar">${TERM[key(c[0])]}</span>`:''}<small>tap to flip</small></div><div class="b">${c[1]}</div></div></div>
     <div class="fc-count">Card ${k+1} of ${order.length} · ${p.known.length} known${known?' · you know this one':''}</div>
     <div class="fc-ctl"><button class="btn plain" data-a="prev" aria-label="Previous card">←</button><button class="btn plain" data-a="again">Again</button><button class="btn lap" data-a="know">I know it</button><button class="btn plain" data-a="next" aria-label="Next card">→</button></div><div class="fc-ctl2"><button class="linkbtn" data-a="shuf">Shuffle the deck</button></div>`;
     const fc = el.querySelector('#fc'); const flip = () => fc.classList.toggle('flip');
@@ -351,7 +360,7 @@ function lessonIndex(){
 }
 function glossView(){
   const all = [];
-  U.forEach(u=>u.sections.forEach((s,k)=>s.blocks.forEach(b=>{ if(b.t==='def') all.push({term:b.term, ar:b.ar||'', h:b.h, u, k}); })));
+  U.forEach(u=>u.sections.forEach((s,k)=>s.blocks.forEach(b=>{ if(b.t==='def') all.push({term:b.term, ar:b.ar||'', h:b.h+(b.arh?`<span class="arh" dir="rtl" lang="ar">${b.arh}</span>`:''), u, k}); })));
   (EX.glossary||[]).forEach(g=>all.push({term:g[0], ar:g[1], h:g[2], u:null}));
   all.sort((a,b)=>strip(a.term).localeCompare(strip(b.term)));
   window.__gl = all;
@@ -421,7 +430,7 @@ document.addEventListener('click', e => {
     sl.forEach((x,i)=>setTimeout(()=>{ x.classList.add('down'); li[i].hidden = false; if (i===sl.length-1) { dm.disabled = false; dm.textContent = 'Play it again'; } }, i*650)); return;
   }
   const al = e.target.closest('[data-all]');
-  if (al) { const d = [...document.querySelectorAll('.alld')], open = d.some(x=>!x.open); d.forEach(x=>x.open=open); al.textContent = open ? 'Close the details' : 'Open every detail in this unit'; return; }
+  if (al) { const d = [...document.querySelectorAll('.alld')], open = d.some(x=>!x.open); d.forEach(x=>x.open=open); al.textContent = open ? 'Fold them again' : 'Open all the folded parts'; return; }
   const r = e.target.closest('[data-reveal]');
   if (r) { const t = r.closest('.think'); t.classList.toggle('open'); r.textContent = t.classList.contains('open') ? 'Hide the answer' : 'Show the answer'; return; }
   const a = e.target.closest('a[href^="#"]');
